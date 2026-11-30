@@ -1,17 +1,17 @@
-Mulai 2026-11-30 02:34 WIB (Senin = segarkan semua insight: True)
-nopal-ig: 98 posting, followers 209170 | 
+Mulai 2026-11-30 11:31 WIB (Senin = segarkan semua insight: True)
+nopal-ig: 98 posting, followers 209164 | 
 nopal-fb: /posts tidak terbaca ((#10) This endpoint requires the 'pages_read_user_content' permission or the 'Pa)
 nopal-fb: /published_posts tidak terbaca ((#10) This endpoint requires the 'pages_read_user_content' permission or the 'Pa)
-nopal-fb: 49 posting (Reels 50), followers 44008 | hanya posting yang diterbitkan mesin konten (daftar posting Page butuh izin pages_read_user_content); views 47 posting tidak tersedia
-portal-ig: 54 posting, followers 4230 | 
+nopal-fb: 49 posting (Reels 50), followers 44006 | hanya posting yang diterbitkan mesin konten (daftar posting Page butuh izin pages_read_user_content); views 47 posting tidak tersedia
+portal-ig: 55 posting, followers 4230 | 
 portal-fb: /posts tidak terbaca ((#10) This endpoint requires the 'pages_read_user_content' permission or the 'Pa)
 portal-fb: /published_posts tidak terbaca ((#10) This endpoint requires the 'pages_read_user_content' permission or the 'Pa)
-portal-fb: 41 posting (Reels 14), followers 0 | hanya posting yang diterbitkan mesin konten (daftar posting Page butuh izin pages_read_user_content); views 13 posting tidak tersedia
-nopal-threads: 145 posting | 
+portal-fb: 42 posting (Reels 15), followers 0 | hanya posting yang diterbitkan mesin konten (daftar posting Page butuh izin pages_read_user_content); views 14 posting tidak tersedia
+nopal-threads: 146 posting | 
 nopal-yt: 15 video dari feed (Nopal • Spesialis Bangun Sosial Media)
 sk-id-yt: 15 video dari feed (Skalarium)
 sk-en-yt: 15 video dari feed (skalarium english)
 sk-id-ig: 50 posting publik, followers 6
 sk-en-ig: 50 posting publik, followers 3
 Issue data #1: 9 komentar diperbarui
-Selesai: 786 konten. nopal-ig=OK, nopal-threads=OK, nopal-yt=SEBAGIAN, nopal-tiktok=TIDAK TERSEDIA, nopal-fb=SEBAGIAN, portal-fb=SEBAGIAN, portal-ig=OK, sk-id-ig=SEBAGIAN, sk-id-fb=TIDAK TERSEDIA, sk-id-yt=SEBAGIAN, sk-id-tiktok=TIDAK TERSEDIA, sk-en-ig=SEBAGIAN, sk-en-fb=TIDAK TERSEDIA, sk-en-yt=SEBAGIAN, sk-en-tiktok=TIDAK TERSEDIA
+Selesai: 793 konten. nopal-ig=OK, nopal-threads=OK, nopal-yt=SEBAGIAN, nopal-tiktok=TIDAK TERSEDIA, nopal-fb=SEBAGIAN, portal-fb=SEBAGIAN, portal-ig=OK, sk-id-ig=SEBAGIAN, sk-id-fb=TIDAK TERSEDIA, sk-id-yt=SEBAGIAN, sk-id-tiktok=TIDAK TERSEDIA, sk-en-ig=SEBAGIAN, sk-en-fb=TIDAK TERSEDIA, sk-en-yt=SEBAGIAN, sk-en-tiktok=TIDAK TERSEDIA
