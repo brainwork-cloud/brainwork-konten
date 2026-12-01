@@ -1,5 +1,5 @@
 {
-"diperbarui": "2026-12-01 07:23 WIB",
+"diperbarui": "2026-12-01 19:13 WIB",
 "rows": [
 {
 "kode": "nopal-fb",
@@ -251,7 +251,7 @@
 "kode": "nopal-fb",
 "akun": "Page Nopal Brainwork",
 "tanggal": "2026-12-01",
-"followers": 44002
+"followers": 44005
 },
 {
 "kode": "nopal-ig",
@@ -503,7 +503,7 @@
 "kode": "nopal-ig",
 "akun": "@nopal.brainwork",
 "tanggal": "2026-12-01",
-"followers": 209142
+"followers": 209132
 },
 {
 "kode": "nopal-threads",
@@ -755,7 +755,7 @@
 "kode": "nopal-threads",
 "akun": "@nopal.brainwork",
 "tanggal": "2026-12-01",
-"followers": 10000
+"followers": 10006
 },
 {
 "kode": "portal-fb",
@@ -1763,7 +1763,7 @@
 "kode": "sk-id-ig",
 "akun": "@skalarium",
 "tanggal": "2026-12-01",
-"followers": 6
+"followers": 7
 }
 ]
 }
