@@ -193,5 +193,8 @@
  "d6be311eb76b4baa8d9b6a7b89f771f9": "specs__BW-261202-02__202612021212.json",
  "f5134d478fbf023b2bc676ebafd43128": "specs__BW-261204-01__202612021215.json",
  "ed7ec300d0c2956f66dc0782cc850722": "queue__BW-261203-01__threads__202612021240.json",
- "e01060fbf8fdf54424f9696d0c4654fc": "queue__BW-261202-02__instagram__202612021858.json"
+ "e01060fbf8fdf54424f9696d0c4654fc": "queue__BW-261202-02__instagram__202612021858.json",
+ "84cea79cc014e16f94ddceb57fc78302": "portal__PT-261203-01__202612030630.json",
+ "6219dda96f927b1f056a22324e83c282": "queue__PT-261203-01__facebook_portal__202612030630.json",
+ "8ee29641ee967b1d43d4daff67e3bd69": "queue__PT-261203-01__instagram_portal__202612030630.json"
 }
