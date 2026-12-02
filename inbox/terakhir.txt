@@ -1,3 +1,3 @@
-14 file di inbox
-masuk: specs__BW-261202-02__202612021212.json -> specs/BW-261202-02.json
+1 file di inbox
+masuk: specs__BW-261204-01__202612021215.json -> specs/BW-261204-01.json
 selesai: 1 file diimpor, 0 gagal
