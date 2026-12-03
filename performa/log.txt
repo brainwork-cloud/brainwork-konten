@@ -1,8 +1,8 @@
-Mulai 2026-12-03 20:53 WIB (Senin = segarkan semua insight: False)
-nopal-ig: 100 posting, followers 209051 | 
+Mulai 2026-12-04 05:19 WIB (Senin = segarkan semua insight: False)
+nopal-ig: 100 posting, followers 209042 | 
 nopal-fb: /posts tidak terbaca ((#10) This endpoint requires the 'pages_read_user_content' permission or the 'Pa)
 nopal-fb: /published_posts tidak terbaca ((#10) This endpoint requires the 'pages_read_user_content' permission or the 'Pa)
-nopal-fb: 47 posting (Reels 50), followers 43987 | hanya posting yang diterbitkan mesin konten (daftar posting Page butuh izin pages_read_user_content); views 45 posting tidak tersedia
+nopal-fb: 47 posting (Reels 50), followers 43983 | hanya posting yang diterbitkan mesin konten (daftar posting Page butuh izin pages_read_user_content); views 45 posting tidak tersedia
 portal-ig: 56 posting, followers 4229 | 
 portal-fb: /posts tidak terbaca ((#10) This endpoint requires the 'pages_read_user_content' permission or the 'Pa)
 portal-fb: /published_posts tidak terbaca ((#10) This endpoint requires the 'pages_read_user_content' permission or the 'Pa)
