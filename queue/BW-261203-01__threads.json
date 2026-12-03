@@ -1,1 +1,22 @@
-{"id": "BW-261203-01", "platform": "threads", "publish_at": "2026-12-03T08:00:00+07:00", "status": "approved", "posts": ["Bingung mau posting apa minggu ini? Jawabannya biasanya sudah ada di DM kamu.\nIni cara aku pakai AI buat ubah pertanyaan calon pembeli jadi ide konten seminggu.", "1. Kumpulkan dulu pertanyaannya. Salin pertanyaan dari DM dan komentar ke satu catatan, apa adanya.\nContoh fiktif: \"bisa COD?\", \"tahan berapa lama?\", \"bedanya sama yang murah apa?\"", "2. Minta AI kelompokkan jadi 3-4 tema. Prompt: \"Kelompokkan pertanyaan ini jadi 4 tema, urutkan dari yang paling sering muncul.\"\n3. Minta 1 format per tema: carousel, utas Threads, atau naskah Reels.", "4. Cek ulang sebelum dipakai. AI kadang menambah klaim yang produkmu nggak punya, jadi hapus yang bukan fakta.\nPertanyaan pembeli itu bahan konten paling jujur.\nPertanyaan apa yang paling sering masuk ke DM kamu?"]}
+{
+  "id": "BW-261203-01",
+  "platform": "threads",
+  "publish_at": "2026-12-03T08:00:00+07:00",
+  "status": "posted",
+  "posts": [
+    "Bingung mau posting apa minggu ini? Jawabannya biasanya sudah ada di DM kamu.\nIni cara aku pakai AI buat ubah pertanyaan calon pembeli jadi ide konten seminggu.",
+    "1. Kumpulkan dulu pertanyaannya. Salin pertanyaan dari DM dan komentar ke satu catatan, apa adanya.\nContoh fiktif: \"bisa COD?\", \"tahan berapa lama?\", \"bedanya sama yang murah apa?\"",
+    "2. Minta AI kelompokkan jadi 3-4 tema. Prompt: \"Kelompokkan pertanyaan ini jadi 4 tema, urutkan dari yang paling sering muncul.\"\n3. Minta 1 format per tema: carousel, utas Threads, atau naskah Reels.",
+    "4. Cek ulang sebelum dipakai. AI kadang menambah klaim yang produkmu nggak punya, jadi hapus yang bukan fakta.\nPertanyaan pembeli itu bahan konten paling jujur.\nPertanyaan apa yang paling sering masuk ke DM kamu?"
+  ],
+  "result": {
+    "ids": [
+      "18107334758636004",
+      "18112088168186593",
+      "18111410321619309",
+      "17984476719137934"
+    ],
+    "url": "https://www.threads.com/@nopal.brainwork/post/Dgd5-xTmsUT"
+  },
+  "posted_at": "2026-12-03T01:04:46.725708+00:00"
+}
