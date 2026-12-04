@@ -12,6 +12,9 @@ scene terlihat seperti satu "acara". Kolom umum (semua opsional kecuali yang dis
   "kicker": "yang pertama"     tulisan miring emas di atas judul
   "judul": "META AD LIBRARY"   huruf tegak tebal (otomatis kapital); **kata** = emas
   "aksen": "gratis & legal"    baris miring serif emas di bawah judul
+  "gaya": "clean"              STANDAR sejak 4 Des 2026 (default; "editorial" = gaya lama grid/bintang/Anton): latar polos tanpa grid/bintang, header tipis + garis progres,
+                               judul Poppins Bold (bukan kapital), label teks tipis, foto tanpa bingkai putih, kartu gelap transparan
+  "bawah_ekstra": 300          tambah tinggi area visual ke bawah (px) untuk video tanpa subtitle atau carousel; default 0
 
 Jenis:
   ed_judul   pembuka bagian / pernyataan. + "foto" opsional (foto berbingkai di bawah judul), "tag" (label di bingkai)
@@ -20,6 +23,9 @@ Jenis:
              (tanpa foto = ikon besar di bingkai; ikon dari scenes_extra: check, cross, clock, chart, doc, chat, ...)
   ed_situs   tangkapan layar situs di jendela browser yang menggulir pelan. "situs": "https://contoh.com" (ditangkap Playwright
              saat render; gagal = kerangka halaman), atau "gambar": {"file": "contoh/x.png"}; "url_tampil" opsional
+  ed_klip    klip video asli (dokumentasi acara, B-roll) penuh layar + gradasi gelap atas + banner/judul editorial di atasnya.
+             "klip": {"file": "aset/x/klip.mov", "mulai": 0.0}, "tag": "1 Des 2026" (label di bawah), judul/aksen/kicker/no opsional.
+             Klip dipotong-isi (crop) ke 9:16, 30 fps, tanpa suara (musik dari renderer). (4 Des 2026)
   ed_daftar  2-4 kartu putih bernomor muncul satu per satu. "items": ["Kalimat pembuka", "Penawaran", "Format"]
   ed_angka   angka besar menghitung naik. "angka": "2.684.092", "satuan": "pelamar" (+ judul/aksen opsional)
   ed_cta     ajakan komentar: kolom komentar dengan kata kunci yang diketik. "kata": "LIBRARY", "judul": "TULIS", "aksen": "di kolom komentar"
@@ -35,7 +41,7 @@ from functools import lru_cache
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-TIPE = ("ed_judul", "ed_foto", "ed_banding", "ed_situs", "ed_daftar", "ed_angka", "ed_cta")
+TIPE = ("ed_judul", "ed_foto", "ed_banding", "ed_situs", "ed_klip", "ed_daftar", "ed_angka", "ed_cta")
 FOTO_TIPE = ("ed_judul", "ed_foto", "ed_banding")   # scene yang memasang foto berbingkai (dihitung standar foto)
 
 UNGU = (123, 47, 190)
@@ -50,6 +56,9 @@ def register(rm):
     eo, eob, seg, clamp = rm.eo, rm.eob, rm.seg, rm.clamp
     X0 = 70
     XW = W - 2 * X0
+    GAYA = ["editorial"]
+    bersih = lambda: GAYA[0] == "clean"
+    LEMBUT = (226, 222, 234)
 
     # ---------- font ----------
     @lru_cache(maxsize=64)
@@ -122,7 +131,24 @@ def register(rm):
     rnd = random.Random(7)
     BINTANG = [(rnd.randrange(W), rnd.randrange(120, 1180), rnd.choice((1, 1, 2, 2, 3)), rnd.random() * 6.3) for _ in range(70)]
 
+    @lru_cache(maxsize=1)
+    def dasar_bersih():
+        im = Image.new("RGB", (W, H))
+        d = ImageDraw.Draw(im)
+        a, b = (17, 16, 24), (7, 7, 10)
+        for y in range(H):
+            p = y / H
+            d.line([(0, y), (W, y)], fill=tuple(int(a[k] + (b[k] - a[k]) * p) for k in range(3)))
+        glow = Image.new("L", (W, H), 0)
+        ImageDraw.Draw(glow).ellipse([W - 700, -500, W + 300, 400], fill=60)
+        glow = glow.filter(ImageFilter.GaussianBlur(200))
+        im.paste(Image.new("RGB", (W, H), (70, 40, 120)), (0, 0), glow)
+        return im
+
     def latar(fr, t):
+        if bersih():
+            fr.img.paste(dasar_bersih(), (0, 0))
+            return
         fr.img.paste(dasar(), (0, 0))
         d = fr.d
         off = (t * 7) % 96
@@ -174,7 +200,32 @@ def register(rm):
         d.text((112, 60), rm.HANDLE, font=pop("r", 24), fill=REDUP + (255,))
         return im
 
+    @lru_cache(maxsize=1)
+    def kepala_bersih():
+        av = avatar(64)
+        im = Image.new("RGBA", (W - 2 * X0, 80), (0, 0, 0, 0))
+        im.paste(av, (0, 8), av)
+        d = ImageDraw.Draw(im)
+        d.text((80, 40), "Nopal Brainwork", font=pop("s", 28), fill=PUTIH + (255,), anchor="lm")
+        x2 = 80 + UK.textlength("Nopal Brainwork", font=pop("s", 28)) + 14
+        d.text((x2, 41), rm.HANDLE, font=pop("r", 24), fill=(140, 136, 156, 255), anchor="lm")
+        return im
+
     def kepala(fr, s, t):
+        if bersih():
+            tempel(fr, kepala_bersih(), X0, 150)
+            n = int(s.get("total") or 0)
+            k = int(s.get("no") or 0)
+            if n > 1:
+                gap = 10
+                sw = (XW - gap * (n - 1)) / n
+                for i in range(n):
+                    x = X0 + i * (sw + gap)
+                    fr.d.rounded_rectangle([x, 118, x + sw, 123], radius=3, fill=(60, 58, 72))
+                    isi = 1.0 if i + 1 < k else (eo(seg(t, 0.0, 0.6)) if i + 1 == k else 0)
+                    if isi > 0:
+                        fr.d.rounded_rectangle([x, 118, x + max(6, sw * isi), 123], radius=3, fill=(235, 232, 240))
+            return
         tempel(fr, banner(), X0, BANNER_Y)
         n = int(s.get("total") or 0)
         k = int(s.get("no") or 0)
@@ -212,9 +263,31 @@ def register(rm):
             d.text((x0 + lw / 2, hh / 2), label, font=f_lb, fill=PUTIH + (255,), anchor="mm")
         return im.resize((im.width // S, im.height // S), Image.LANCZOS)
 
+    @lru_cache(maxsize=64)
+    def label_bersih(no, label):
+        f1, f2 = pop("b", 26), pop("s", 23)
+        w2 = sum(UK.textlength(c, font=f2) + 4 for c in label)
+        im = Image.new("RGBA", (int(60 + 56 + w2 + 10), 44), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        d.text((0, 22), f"{no:02d}", font=f1, fill=EMAS + (255,), anchor="lm")
+        x = UK.textlength(f"{no:02d}", font=f1) + 16
+        d.line([(x, 22), (x + 40, 22)], fill=EMAS + (150,), width=2)
+        x += 56
+        for c in label:
+            d.text((x, 23), c, font=f2, fill=(196, 192, 208, 255), anchor="lm")
+            x += UK.textlength(c, font=f2) + 4
+        return im
+
     def chip(fr, s, t, y):
         if not s.get("no"):
             return y
+        if bersih():
+            if not s.get("label"):
+                return y
+            im = label_bersih(int(s["no"]), (s.get("label") or "").upper()[:26])
+            p = eo(seg(t, 0.0, 0.4))
+            tempel(fr, im, X0 - 24 * (1 - p), y, p)
+            return y + im.height + 20
         im = chip_img(int(s["no"]), (s.get("label") or "").upper()[:22])
         p = eo(seg(t, 0.0, 0.4))
         tempel(fr, im, X0 - 40 * (1 - p), y, p)
@@ -256,6 +329,8 @@ def register(rm):
 
     def judul_blok(fr, s, t, y, t0=0.12, besar=(132, 118, 104, 92, 84), aksen_sz=(104, 92, 82, 72), maxb=2, tengah=False, aksen_maxb=2):
         """Kicker miring + judul tegak kapital + aksen miring emas. -> y bawah."""
+        if bersih():
+            return judul_bersih(fr, s, t, y, t0, besar, aksen_sz, maxb, tengah, aksen_maxb)
         if s.get("kicker"):
             im = teks_img(s["kicker"], "InstrumentSerif-Italic.ttf", 66, EMAS)
             p = eo(seg(t, t0 - 0.06, t0 + 0.34))
@@ -280,6 +355,37 @@ def register(rm):
                 tempel(fr, im, x - 14 * (1 - p), y + 8, p)
                 y += int(sz * 0.98)
             y += 18
+        return y
+
+    def judul_bersih(fr, s, t, y, t0, besar, aksen_sz, maxb, tengah, aksen_maxb):
+        jud = lambda sz: F("Poppins-Bold.ttf", sz)
+        if s.get("kicker"):
+            k = s["kicker"].upper()
+            im = teks_img(k, "Poppins-SemiBold.ttf", 25, EMAS, 4)
+            p = eo(seg(t, t0 - 0.06, t0 + 0.34))
+            x = (W - im.width) / 2 if tengah else X0
+            tempel(fr, im, x, y + 14 * (1 - p), p)
+            y += im.height + 8
+        if s.get("judul"):
+            teks = s["judul"]
+            sizes = [int(v * 0.74) for v in besar]
+            sz = pas(teks, jud, sizes, XW, maxb + 1)
+            for i, b in enumerate(bungkus(teks, jud(sz), XW)):
+                im = baris_img(tuple(b), "Poppins-Bold.ttf", sz, PUTIH)
+                p = eo(seg(t, t0 + 0.07 * i, t0 + 0.07 * i + 0.42))
+                x = (W - im.width) / 2 if tengah else X0
+                tempel(fr, im, x, y + 28 * (1 - p), p)
+                y += int(sz * 1.16)
+        if s.get("aksen"):
+            sizes = [int(v * 0.82) for v in aksen_sz]
+            sz = pas(s["aksen"], miring, sizes, XW, aksen_maxb)
+            for i, b in enumerate(bungkus(s["aksen"], miring(sz), XW)[:aksen_maxb]):
+                im = baris_img(tuple((w, False) for w, _ in b), "InstrumentSerif-Italic.ttf", sz, LEMBUT)
+                p = eo(seg(t, t0 + 0.3 + 0.08 * i, t0 + 0.72 + 0.08 * i))
+                x = (W - im.width) / 2 if tengah else X0
+                tempel(fr, im, x - 10 * (1 - p), y + 2, p)
+                y += int(sz * 1.02)
+            y += 14
         return y
 
     # ---------- foto berbingkai ----------
@@ -356,7 +462,17 @@ def register(rm):
         w = int(tw + 2 * 24 * S + 22 * S)
         im = Image.new("RGBA", (w, hh), (0, 0, 0, 0))
         d = ImageDraw.Draw(im)
-        if gaya == "emas":
+        if gaya == "bersih":
+            f = pop("s", 21 * S)
+            tw = UK.textlength(teks, font=f)
+            hh = 46 * S
+            w = int(tw + 2 * 18 * S + 18 * S)
+            im = Image.new("RGBA", (w, hh), (0, 0, 0, 0))
+            d = ImageDraw.Draw(im)
+            d.rounded_rectangle([0, 0, w - 1, hh - 1], radius=12 * S, fill=(10, 10, 14, 190))
+            d.ellipse([16 * S, hh / 2 - 5 * S, 26 * S, hh / 2 + 5 * S], fill=EMAS + (255,))
+            d.text((34 * S, hh / 2), teks, font=f, fill=(240, 238, 244, 255), anchor="lm")
+        elif gaya == "emas":
             d.rounded_rectangle([0, 0, w - 1, hh - 1], radius=hh // 2, fill=EMAS + (255,))
             d.ellipse([20 * S, hh / 2 - 7 * S, 34 * S, hh / 2 + 7 * S], fill=GELAP + (255,))
             d.text((44 * S, hh / 2), teks, font=f, fill=GELAP + (255,), anchor="lm")
@@ -368,7 +484,7 @@ def register(rm):
 
     def bingkai(fr, f, x, y, w, h, t, dur, tag=None, t0=0.15, rot=0.0, ikon="image", gaya_tag="gelap", zoom_arah=1):
         """Foto (atau pengganti) dalam bingkai putih bersudut bulat, zoom pelan, label di pojok kiri atas, kredit kiri bawah."""
-        r, bd = 28, 9
+        r, bd = (24, 0) if bersih() else (28, 9)
         iw, ih = w - 2 * bd, h - 2 * bd
         foto, lab = ambil_foto(f, iw, ih) if f not in (None, False) else (None, "")
         p = clamp(t / max(0.6, dur))
@@ -388,6 +504,8 @@ def register(rm):
         ImageDraw.Draw(mi).rounded_rectangle([0, 0, iw * 2 - 1, ih * 2 - 1], radius=(r - 6) * 2, fill=255)
         mi = mi.resize((iw, ih), Image.LANCZOS)
         kart.paste(isi, (bd, bd), mi)
+        if bersih():
+            ImageDraw.Draw(kart).rounded_rectangle([0, 0, w - 1, h - 1], radius=r, outline=(255, 255, 255, 46), width=2)
         if lab:
             d = ImageDraw.Draw(kart)
             gr = Image.new("L", (iw, 90), 0)
@@ -403,7 +521,10 @@ def register(rm):
         ox, oy = x - (kart.width - w) / 2, y - (kart.height - h) / 2
         tempel(fr, sh, ox - 50, oy - 50, a * 0.9, sk, cx=kart.width / 2 + 50, cy=kart.height / 2 + 50)
         tempel(fr, kart, ox, oy, a, sk)
-        if tag:
+        if tag and bersih():
+            ti = tag_img(tag.upper()[:30], "bersih")
+            tempel(fr, ti, ox + 22, oy + 22, seg(t, t0 + 0.35, t0 + 0.6))
+        elif tag:
             ti = tag_img(tag.upper()[:28], gaya_tag)
             pt = eob(seg(t, t0 + 0.35, t0 + 0.75))
             tempel(fr, ti, x + 26, y - ti.height / 2, seg(t, t0 + 0.35, t0 + 0.55), 0.6 + 0.4 * pt, cx=0, cy=ti.height / 2)
@@ -419,7 +540,7 @@ def register(rm):
             y = judul_blok(fr, s, t, y + 80, besar=(140, 124, 110, 96, 86), maxb=3)
         if ada_foto:
             top = y + 34
-            hh = 1140 - top
+            hh = 1140 + int(s.get("bawah_ekstra", 0)) - top
             if hh >= 220:
                 bingkai(fr, s.get("foto") or {}, X0, top, XW, hh, t, dur, s.get("tag"), t0=0.35, ikon=s.get("ikon", "image"))
         elif s.get("catatan"):
@@ -431,7 +552,7 @@ def register(rm):
         y = chip(fr, s, t, 300)
         y = judul_blok(fr, s, t, y, besar=(96, 88, 80, 72), aksen_sz=(80, 72, 64), maxb=2, aksen_maxb=1)
         top = max(y + 36, 520)
-        bingkai(fr, s.get("foto") or {}, X0, top, XW, 1135 - top, t, dur, s.get("tag") or "FOTO ILUSTRASI", t0=0.25,
+        bingkai(fr, s.get("foto") or {}, X0, top, XW, 1135 + int(s.get("bawah_ekstra", 0)) - top, t, dur, s.get("tag") or "FOTO ILUSTRASI", t0=0.25,
                 ikon=s.get("ikon", "image"))
 
     def sc_banding(fr, s, t, dur):
@@ -441,7 +562,7 @@ def register(rm):
         top = max(y + 50, 560)
         gap = 34
         w = (XW - gap) // 2
-        hh = 1120 - top
+        hh = 1120 + int(s.get("bawah_ekstra", 0)) - top
         for j, (sisi, rot, x) in enumerate(((s.get("kiri") or {}, -2.2, X0), (s.get("kanan") or {}, 2.2, X0 + w + gap))):
             t0 = 0.3 + 0.35 * j
             if True:
@@ -511,7 +632,7 @@ def register(rm):
         y = chip(fr, s, t, 300)
         y = judul_blok(fr, s, t, y, besar=(92, 84, 76, 70), aksen_sz=(76, 68, 60), maxb=2, aksen_maxb=1)
         top = max(y + 34, 520)
-        x, w, h = X0 + 20, XW - 40, 1135 - top
+        x, w, h = X0 + 20, XW - 40, 1135 + int(s.get("bawah_ekstra", 0)) - top
         bar = 74
         a = eo(seg(t, 0.2, 0.6))
         sk = 0.92 + 0.08 * eob(seg(t, 0.2, 0.75))
@@ -556,7 +677,7 @@ def register(rm):
         tempel(fr, sh, x - 50, top - 50, a * 0.9, sk, cx=w / 2 + 50, cy=h / 2 + 50)
         tempel(fr, win, x, top, a, sk)
         if s.get("tag"):
-            ti = tag_img(s["tag"].upper()[:28], "emas")
+            ti = tag_img(s["tag"].upper()[:28], "bersih" if bersih() else "emas")
             tempel(fr, ti, x + 30, top + h - ti.height / 2, seg(t, 0.6, 0.8), 0.6 + 0.4 * eob(seg(t, 0.6, 1.0)), cx=0, cy=ti.height / 2)
 
     def _format_angka(target_str, p):
@@ -581,21 +702,24 @@ def register(rm):
         latar(fr, t); kepala(fr, s, t)
         y = chip(fr, s, t, 310)
         if s.get("kicker"):
-            im = teks_img(s["kicker"], "InstrumentSerif-Italic.ttf", 70, EMAS)
+            im = teks_img(s["kicker"], "InstrumentSerif-Italic.ttf", 70 if not bersih() else 60, EMAS if not bersih() else LEMBUT)
             tempel(fr, im, (W - im.width) / 2, y + 30, eo(seg(t, 0.05, 0.4)))
-        cy = 700
-        gl = cahaya(320)
-        tempel(fr, gl, W / 2 - 320, cy - 320, seg(t, 0.1, 0.6) * (0.85 + 0.15 * math.sin(t * 2.2)))
+        cy = 700 + int(s.get("bawah_ekstra", 0)) // 2
+        if not bersih():
+            gl = cahaya(320)
+            tempel(fr, gl, W / 2 - 320, cy - 320, seg(t, 0.1, 0.6) * (0.85 + 0.15 * math.sin(t * 2.2)))
         p = eo(seg(t, 0.15, min(dur * 0.6, 1.6)))
         teks = _format_angka(str(s.get("angka", "0")), p)
-        sz = 260
-        while sz > 120 and UK.textlength(teks, font=tegak(sz)) > XW:
+        fn_a = "Poppins-Bold.ttf" if bersih() else "Anton-Regular.ttf"
+        sz = 210 if bersih() else 260
+        while sz > 100 and UK.textlength(teks, font=F(fn_a, sz)) > XW:
             sz -= 10
-        im = teks_img(teks, "Anton-Regular.ttf", sz, EMAS)
+        im = teks_img(teks, fn_a, sz, EMAS)
         tempel(fr, im, (W - im.width) / 2, cy - im.height / 2 - 20, seg(t, 0.1, 0.3), 0.85 + 0.15 * eob(seg(t, 0.1, 0.6)))
         y = cy + sz // 2 + 30
         if s.get("satuan"):
-            im = teks_img(s["satuan"].upper()[:30], "Poppins-Bold.ttf", 46, PUTIH, 4)
+            im = teks_img(s["satuan"].upper()[:30], "Poppins-SemiBold.ttf" if bersih() else "Poppins-Bold.ttf", 34 if bersih() else 46,
+                          (196, 192, 208) if bersih() else PUTIH, 4)
             tempel(fr, im, (W - im.width) / 2, y, eo(seg(t, 0.5, 0.9)))
             y += im.height + 20
         s2 = {k: v for k, v in s.items() if k in ("judul", "aksen")}
@@ -609,7 +733,7 @@ def register(rm):
         s2.setdefault("aksen", "di kolom komentar")
         y = judul_blok(fr, s2, t, 330, besar=(150, 132, 116), aksen_sz=(110, 96, 84), maxb=1, tengah=True)
         top = max(y + 40, 640)
-        w, h = XW - 40, 1130 - top
+        w, h = XW - 40, 1130 + int(s.get("bawah_ekstra", 0)) - top
         x = X0 + 20
         a = eo(seg(t, 0.3, 0.7))
         card = Image.new("RGBA", (w, h), (0, 0, 0, 0))
@@ -654,9 +778,62 @@ def register(rm):
         tempel(fr, sh, x - 50, top - 50, a * 0.9)
         tempel(fr, card, x, top + 40 * (1 - a), a)
         # chip kata kunci melayang
-        ti = tag_img(f"KETIK: {kata}", "emas")
+        ti = tag_img(f"KETIK: {kata}", "bersih" if bersih() else "emas")
         pt = eob(seg(t, 0.6, 1.0))
         tempel(fr, ti, W - X0 - ti.width - 10, top - ti.height / 2 + 6 * math.sin(t * 2.5), seg(t, 0.6, 0.8), 0.5 + 0.5 * pt)
+
+    _KLIP = {}
+
+    def klip_frame(k, t, dur):
+        """Frame klip (RGB 1080x1920) pada detik t; frame diekstrak sekali per klip ke folder sementara."""
+        key = (k.get("file"), float(k.get("mulai", 0)), round(dur, 2), bool(k.get("cerah")))
+        if key not in _KLIP:
+            src = os.path.join(rm.HERE, k["file"])
+            d = os.path.join(os.environ.get("RUNNER_TEMP") or "/tmp", "ed_klip", hashlib.md5(repr(key).encode()).hexdigest())
+            os.makedirs(d, exist_ok=True)
+            if not os.listdir(d):
+                import subprocess
+                vf = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps=30"
+                if k.get("cerah"):   # koreksi cahaya ringan untuk klip HP di ruangan
+                    vf += ",eq=brightness=0.03:contrast=1.07:saturation=1.06:gamma=1.10,unsharp=5:5:0.6"
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(key[1]), "-i", src, "-t", str(dur + 0.2),
+                                "-vf", vf,
+                                "-q:v", "3", os.path.join(d, "f%05d.jpg")], check=False)
+            _KLIP[key] = sorted(os.path.join(d, f) for f in os.listdir(d))
+        fs = _KLIP[key]
+        if not fs:
+            return None
+        return Image.open(fs[min(len(fs) - 1, int(t * 30))]).convert("RGB")
+
+    @lru_cache(maxsize=2)
+    def gradasi_atas(h=1150):
+        g = Image.new("L", (W, H), 0)
+        d = ImageDraw.Draw(g)
+        for y in range(h):
+            p = 0 if y < 620 else (y - 620) / (h - 620)
+            d.line([(0, y), (W, y)], fill=int(238 * (1 - p) ** 1.3))
+        for y in range(H - 520, H):
+            d.line([(0, y), (W, y)], fill=int(150 * ((y - (H - 520)) / 520) ** 1.6))
+        return g
+
+    def sc_klip(fr, s, t, dur):
+        im = klip_frame(s.get("klip") or {}, t, dur)
+        if im is None:
+            latar(fr, t)
+        else:
+            z = 1.0 + 0.04 * clamp(t / max(0.5, dur))
+            if z > 1.001:
+                cw, ch = W / z, H / z
+                im = im.resize((W, H), Image.BILINEAR, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
+            fr.img.paste(im, (0, 0))
+            fr.img.paste((8, 6, 16), (0, 0), gradasi_atas())
+        kepala(fr, s, t)
+        y = chip(fr, s, t, 300)
+        judul_blok(fr, s, t, y, besar=(104, 94, 84, 76), aksen_sz=(80, 72, 64), maxb=2, aksen_maxb=1)
+        if s.get("tag"):
+            ti = tag_img(s["tag"].upper()[:34], "bersih" if bersih() else "gelap")
+            tempel(fr, ti, X0, 1180 + int(s.get("bawah_ekstra", 0)) - ti.height, seg(t, 0.3, 0.5), 0.6 + 0.4 * eob(seg(t, 0.3, 0.7)),
+                   cx=0, cy=ti.height / 2)
 
     def sc_daftar(fr, s, t, dur):
         latar(fr, t); kepala(fr, s, t)
@@ -667,7 +844,7 @@ def register(rm):
             return
         top = max(y + 30, 560)
         gap = 22
-        hh = min(150, int((1130 - top - gap * (len(items) - 1)) / len(items)))
+        hh = min(150 + int(s.get("bawah_ekstra", 0)) // 6, int((1130 + int(s.get("bawah_ekstra", 0)) - top - gap * (len(items) - 1)) / len(items)))
         jarak = min(0.9, max(0.35, (dur - 1.2) / max(1, len(items))))
         for i, it in enumerate(items):
             t0 = 0.45 + i * jarak
@@ -678,6 +855,18 @@ def register(rm):
             w = XW
             card = Image.new("RGBA", (w * S, hh * S), (0, 0, 0, 0))
             dc = ImageDraw.Draw(card)
+            if bersih():
+                dc.rounded_rectangle([0, 0, w * S - 1, hh * S - 1], radius=22 * S, fill=(255, 255, 255, 14), outline=(255, 255, 255, 40), width=2 * S)
+                dc.text((34 * S, hh / 2 * S), f"{i + 1:02d}", font=pop("b", 34 * S), fill=EMAS + (255,), anchor="lm")
+                dc.line([(102 * S, hh * 0.28 * S), (102 * S, hh * 0.72 * S)], fill=(255, 255, 255, 50), width=2 * S)
+                fsz = 40
+                while fsz > 28 and UK.textlength(it, font=pop("s", fsz)) > w - 160:
+                    fsz -= 2
+                dc.text((126 * S, hh / 2 * S), it, font=pop("s", fsz * S), fill=(240, 238, 244, 255), anchor="lm")
+                card = card.resize((w, hh), Image.LANCZOS)
+                yy = top + i * (hh + gap)
+                tempel(fr, card, X0 + 40 * (1 - p), yy, p)
+                continue
             dc.rounded_rectangle([0, 0, w * S - 1, hh * S - 1], radius=30 * S, fill=(250, 249, 252, 255))
             b = hh - 40
             dc.rounded_rectangle([20 * S, 20 * S, (20 + b) * S, (20 + b) * S], radius=22 * S, fill=EMAS + (255,))
@@ -692,6 +881,9 @@ def register(rm):
             tempel(fr, sh, X0 - 50 + 60 * (1 - p), yy - 50, p * 0.7)
             tempel(fr, card, X0 + 60 * (1 - p), yy, p)
 
-    for nama, fn in (("ed_judul", sc_judul), ("ed_foto", sc_foto), ("ed_banding", sc_banding), ("ed_situs", sc_situs), ("ed_daftar", sc_daftar),
+    for nama, fn in (("ed_judul", sc_judul), ("ed_foto", sc_foto), ("ed_banding", sc_banding), ("ed_situs", sc_situs), ("ed_klip", sc_klip), ("ed_daftar", sc_daftar),
                      ("ed_angka", sc_angka), ("ed_cta", sc_cta)):
-        rm.SCENES[nama] = fn
+        def bungkus_gaya(fr, s, t, dur, _fn=fn):
+            GAYA[0] = s.get("gaya") or os.environ.get("ED_GAYA") or "clean"   # standar sejak 4 Des 2026 (Naufal: "ya standar"); "editorial" = gaya lama
+            return _fn(fr, s, t, dur)
+        rm.SCENES[nama] = bungkus_gaya
