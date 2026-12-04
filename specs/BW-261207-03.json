@@ -1,0 +1,17 @@
+{
+ "id": "BW-261207-03",
+ "_catatan": "Spec pembawa aset (4 Des 2026, Claude): carousel SERI PESONA (BW-261207-03) dan Reels rekap PESONA (BW-261205-02) dirender manual dari footage acara + VO Naufal, gaya clean. fetch_media.py specs mengunduh hasil jadi dari Drive _inbox ke aset/; render_carousel dilewati karena _01.jpg sudah ada. Jangan dirender ulang.",
+ "sources": {
+  "aset/BW-261207-03/BW-261207-03_01.jpg": "1Y_TosENdfLKEDk3jrCOo49LxlNHRzSi-",
+  "aset/BW-261207-03/BW-261207-03_02.jpg": "1UAJdF0EHverK8VckLg1g-xno80TBbxfy",
+  "aset/BW-261207-03/BW-261207-03_03.jpg": "1M1kV2ux0dnOoWFkoHId0FBJ43CqAskvy",
+  "aset/BW-261207-03/BW-261207-03_04.jpg": "1Z-zP58S2pnr_Y3D3cvJuFp9bb8ILT_g_",
+  "aset/BW-261207-03/BW-261207-03_05.jpg": "1rX1KUUCAFhz3pGA1eva4ZuUoy2KZGJ_F",
+  "aset/BW-261207-03/BW-261207-03_06.jpg": "1MeyJJlfNEI6sSM9JKjgbvBH0jTsW9EqR",
+  "aset/BW-261207-03/.foto.txt": "1WlcH0M_GB0ViIDP68pdREoLws916t5MT",
+  "aset/BW-261205-02/BW-261205-02.mp4": "19lozfWTujZYPVRr0TH-q4bBTb3ftcycB",
+  "aset/BW-261205-02/BW-261205-02_tiktok.mp4": "1liTahG7Rm9x3yQS5HiH29DS_1EtBNhd8",
+  "aset/BW-261205-02/BW-261205-02_cover.jpg": "1mZwM5pdMxEEuL99D5Ud_F1ZzeMhUXDNO",
+  "aset/BW-261205-02/.foto.txt": "1aLYC2Yn33f4EBGYyhLWz6qyxCRI2D3S2"
+ }
+}

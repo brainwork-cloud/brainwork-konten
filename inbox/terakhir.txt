@@ -1,2 +1,3 @@
-9 file di inbox
-selesai: 0 file diimpor, 0 gagal
+10 file di inbox
+masuk: specs__BW-261207-03__202612041905.json -> specs/BW-261207-03.json
+selesai: 1 file diimpor, 0 gagal
