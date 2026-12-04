@@ -1,5 +1,5 @@
 {
-"diperbarui": "2026-12-04 05:19 WIB",
+"diperbarui": "2026-12-04 18:40 WIB",
 "rows": [
 {
 "kode": "nopal-ig",
@@ -8,9 +8,9 @@
 "akun": "@nopal.brainwork",
 "posting": "Otomatis (Penerbit IG)",
 "plan": "Tab Antrian",
-"followers": 209042,
-"posting_total": 436,
-"konten_tercatat": 100,
+"followers": 209029,
+"posting_total": 440,
+"konten_tercatat": 102,
 "status": "OK",
 "catatan": "lengkap: views, reach, likes, komentar, save, share",
 "id_kanal": ""
@@ -22,7 +22,7 @@
 "akun": "@nopal.brainwork",
 "posting": "Otomatis",
 "plan": "Tab Antrian",
-"followers": 10036,
+"followers": 10040,
 "posting_total": null,
 "konten_tercatat": 147,
 "status": "OK",
@@ -64,7 +64,7 @@
 "akun": "Page Nopal Brainwork",
 "posting": "Mirror dihentikan, menunggu keputusan",
 "plan": "Tab Antrian",
-"followers": 43983,
+"followers": 43979,
 "posting_total": null,
 "konten_tercatat": 47,
 "status": "SEBAGIAN",
@@ -80,7 +80,7 @@
 "plan": "Tab Portal",
 "followers": 0,
 "posting_total": null,
-"konten_tercatat": 43,
+"konten_tercatat": 44,
 "status": "SEBAGIAN",
 "catatan": "hanya posting yang diterbitkan mesin konten (daftar posting Page butuh izin pages_read_user_content); views 14 posting tidak tersedia",
 "id_kanal": ""
@@ -93,8 +93,8 @@
 "posting": "Otomatis (mirror portal)",
 "plan": "Tab Portal",
 "followers": 4229,
-"posting_total": 163,
-"konten_tercatat": 56,
+"posting_total": 165,
+"konten_tercatat": 57,
 "status": "OK",
 "catatan": "lengkap: views, reach, likes, komentar, save, share",
 "id_kanal": ""
@@ -107,8 +107,8 @@
 "posting": "Otomatis (mesin konten)",
 "plan": "Mesin Skalarium",
 "followers": 6,
-"posting_total": 103,
-"konten_tercatat": 103,
+"posting_total": 104,
+"konten_tercatat": 104,
 "status": "SEBAGIAN",
 "catatan": "angka publik (followers, likes, komentar) 50 posting terbaru; views, reach, save butuh token Skalarium",
 "id_kanal": ""
@@ -136,7 +136,7 @@
 "plan": "Mesin Skalarium",
 "followers": null,
 "posting_total": null,
-"konten_tercatat": 103,
+"konten_tercatat": 104,
 "status": "SEBAGIAN",
 "catatan": "views dan likes 15 video terbaru dari feed publik; subscriber dan reach butuh izin baca YouTube",
 "id_kanal": "UCPeNszPzJU28VAgkUSxd3hw"
@@ -163,8 +163,8 @@
 "posting": "Otomatis (mesin konten)",
 "plan": "Mesin Skalarium",
 "followers": 3,
-"posting_total": 92,
-"konten_tercatat": 92,
+"posting_total": 93,
+"konten_tercatat": 93,
 "status": "SEBAGIAN",
 "catatan": "angka publik (followers, likes, komentar) 50 posting terbaru; views, reach, save butuh token Skalarium",
 "id_kanal": ""
@@ -192,7 +192,7 @@
 "plan": "Mesin Skalarium",
 "followers": null,
 "posting_total": null,
-"konten_tercatat": 91,
+"konten_tercatat": 92,
 "status": "SEBAGIAN",
 "catatan": "views dan likes 15 video terbaru dari feed publik; subscriber dan reach butuh izin baca YouTube",
 "id_kanal": "UC_vdJ5nU1A2RXhmQ2_BeNVg"
