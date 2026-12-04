@@ -1,0 +1,12 @@
+{
+ "id": "UJI-VO-PESONA",
+ "mode": "talking_head",
+ "camera": "rekaman/UJI-VO-PESONA/kamera.mp4",
+ "hook": "Sharing personal branding",
+ "highlight_words": ["personal", "branding"],
+ "cut_silence": false,
+ "sources": {"rekaman/UJI-VO-PESONA/kamera.mp4": "1xLb6geo14Vne0l8LBW9hqL9yttGGbHzS"},
+ "whisper_prompt": false,
+ "efek_wajah": false,
+ "_catatan": "4 Des 2026 (Claude): hanya untuk mengambil transkrip berwaktu VO Naufal (aset/UJI-VO-PESONA/UJI-VO-PESONA_words.json) supaya Reels BW-261205-02 bisa diselaraskan + diberi subtitle. Bukan untuk diposting (tidak ada baris Sheet/antrean)."
+}
