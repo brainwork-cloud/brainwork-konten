@@ -1,3 +1,2 @@
 8 file di inbox
-masuk: motion__BW-261205-01__202612041210.json -> motion/BW-261205-01.json
-selesai: 1 file diimpor, 0 gagal
+selesai: 0 file diimpor, 0 gagal
