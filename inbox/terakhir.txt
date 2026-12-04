@@ -1,2 +1,4 @@
-9 file di inbox
-selesai: 0 file diimpor, 0 gagal
+11 file di inbox
+masuk: queue__BW-261203-02__youtube__202612041056.json -> queue/BW-261203-02__youtube.json
+masuk: queue__BW-261204-01__instagram__202612041056.json -> queue/BW-261204-01__instagram.json
+selesai: 2 file diimpor, 0 gagal
