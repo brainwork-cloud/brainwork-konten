@@ -1,0 +1,30 @@
+{
+  "id": "PT-261205-01",
+  "format": "motion",
+  "kategori": "ADS",
+  "judul": "Google Ads: keyword **exact dan phrase match** kini bisa tampil di AI Overviews dan AI Mode",
+  "ringkas": [
+    "Keyword exact dan phrase match di Search kini eligible tampil di AI Overviews dan AI Mode bila query punya intent komersial langsung.",
+    "Keduanya tidak ikut contextual matching untuk pertanyaan eksploratif; itu untuk AI Max, broad match, Shopping, dan Performance Max.",
+    "Help Center mencantumkan Indonesia untuk ads di AI Overviews saja, bahasa Inggris. Metrik masuk report campaign secara agregat."
+  ],
+  "sumber": "Google Ads Help & SE Roundtable",
+  "tanggal": "4 Des 2026",
+  "status": "Bertahap",
+  "foto": {
+    "url": "https://images.unsplash.com/photo-1758612214882-03f8a1d7211f?fm=jpg&q=80&w=1800",
+    "kredit": "Vitaly Gariev / Unsplash",
+    "jenis": "stok"
+  },
+  "gambar": {
+    "jenis": "grafik",
+    "teks": [
+      "Report campaign",
+      "Impression",
+      "Click",
+      "Conversion",
+      ""
+    ]
+  },
+  "caption": "Google Ads kini membuat keyword exact match dan phrase match di Search eligible tampil di AI Overviews dan AI Mode.\n\n• Menurut halaman Google Ads Help tentang ads di pengalaman Search berbasis AI, keyword exact dan phrase match eligible saat query user menunjukkan intent komersial langsung. Keduanya tidak eligible untuk contextual matching pada pertanyaan yang lebih eksploratif.\n• Contextual matching, yaitu pencocokan ke query sekaligus jawaban AI, tetap untuk targeting berbasis AI: AI Max for Search, broad match, Shopping, dan Performance Max. Campaign Search, Shopping, dan Performance Max yang ada otomatis eligible, tanpa campaign atau budget terpisah.\n• Help Center mencantumkan Indonesia untuk ads di AI Overviews saja (tidak termasuk AI Mode), dengan bahasa Inggris. Metrik ads di AI Overviews dan AI Mode masuk report campaign standar secara agregat (impression, click, conversion, cost).\n\nArtinya buat advertiser: campaign Search dengan exact dan phrase match tidak wajib pindah ke broad match atau AI Max agar eligible tampil di AI Overviews dan AI Mode.\n\nStatus: SE Roundtable (4 Des 2026) melaporkan Google mengonfirmasi perubahan ini sudah live. Ketersediaan negara dan bahasa diperluas bertahap; belum ada konfirmasi untuk ads berbahasa Indonesia.\n\nSumber: Google Ads Help: https://support.google.com/google-ads/answer/18826097; SE Roundtable: https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html\nFoto ilustrasi: Vitaly Gariev / Unsplash\n\nFollow Brainwork.id untuk update marketing dan AI tiap hari.\n#GoogleAds #DigitalAds #PPC"
+}

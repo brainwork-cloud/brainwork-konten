@@ -208,5 +208,8 @@
  "3e42f863205aee9ce91ee10749e7324b": "motion__BW-261205-01__202612041210.json",
  "1cb6c2ee93516d7a45a1fa890cd76962": "queue__BW-261207-01__threads__202612041238.json",
  "bb83c465ca6f393177aa856feb9ca2e7": "specs__BW-261207-03__202612041905.json",
- "e6a0a2a4e4b9c154b1a078566b0bc46b": "edits__UJI-VO-PESONA__202612041915.json"
+ "e6a0a2a4e4b9c154b1a078566b0bc46b": "edits__UJI-VO-PESONA__202612041915.json",
+ "dc1863b2d31fe220251c0271d3f4ad2a": "portal__PT-261205-01__202612050627.json",
+ "ce4bcf47234dc10e8cf90c002fefae79": "queue__PT-261205-01__facebook_portal__202612050627.json",
+ "e46d7a62335210da9a5ec9378dcdd68c": "queue__PT-261205-01__instagram_portal__202612050627.json"
 }
