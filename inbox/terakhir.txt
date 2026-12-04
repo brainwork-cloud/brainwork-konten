@@ -1,3 +1,2 @@
 11 file di inbox
-masuk: edits__UJI-VO-PESONA__202612041915.json -> edits/UJI-VO-PESONA.json
-selesai: 1 file diimpor, 0 gagal
+selesai: 0 file diimpor, 0 gagal
