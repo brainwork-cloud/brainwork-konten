@@ -212,5 +212,7 @@
  "dc1863b2d31fe220251c0271d3f4ad2a": "portal__PT-261205-01__202612050627.json",
  "ce4bcf47234dc10e8cf90c002fefae79": "queue__PT-261205-01__facebook_portal__202612050627.json",
  "e46d7a62335210da9a5ec9378dcdd68c": "queue__PT-261205-01__instagram_portal__202612050627.json",
- "01629bbae4e16c45124c1e7730621035": "queue__BW-261205-01__instagram__202612051056.json"
+ "01629bbae4e16c45124c1e7730621035": "queue__BW-261205-01__instagram__202612051056.json",
+ "1660d1a982ef325dcf2a2ac351067d54": "queue__BW-261205-01__youtube__202612051856.json",
+ "bde157d363c1107d47664894f36f0dc7": "queue__BW-261205-02__instagram__202612051856.json"
 }
