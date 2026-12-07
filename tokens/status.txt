@@ -1,7 +1,7 @@
-Cek terakhir: 2026-11-30
-THREADS: diperbarui 2026-11-30, berlaku sampai 2027-01-29
+Cek terakhir: 2026-12-07
+THREADS: diperbarui 2026-12-07, berlaku sampai 2027-02-05
 FACEBOOK: token valid, tidak kedaluwarsa
-PORTAL: OK halaman 'Brainwork.id' (@brainwork.id), token tidak kedaluwarsa, dicek 2026-11-30
-PORTAL_IG: OK @brainwork.id (id 17841450946126838), izin posting ada, dicek 2026-11-30
-NOPAL_IG: OK @nopal.brainwork (id 17841468857262342), izin posting ada, dicek 2026-11-30
+PORTAL: OK halaman 'Brainwork.id' (@brainwork.id), token tidak kedaluwarsa, dicek 2026-12-07
+PORTAL_IG: OK @brainwork.id (id 17841450946126838), izin posting ada, dicek 2026-12-07
+NOPAL_IG: OK @nopal.brainwork (id 17841468857262342), izin posting ada, dicek 2026-12-07
 YOUTUBE: refresh token OK
