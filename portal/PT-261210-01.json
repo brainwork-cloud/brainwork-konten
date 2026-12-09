@@ -1,0 +1,30 @@
+{
+ "id": "PT-261210-01",
+ "format": "motion",
+ "kategori": "PLATFORM",
+ "judul": "Search Console API kini buka data **AI Overviews dan AI Mode** serta platform properties",
+ "ringkas": [
+  "Scope generativeAi di Search Analytics API memberi click, impression, dan CTR dari AI Overviews, AI Mode, dan Discover.",
+  "Data tersedia mundur sampai 18 Mei 2026; average position dan rincian per query tidak termasuk.",
+  "Platform properties untuk YouTube, Instagram, TikTok, dan X kini bisa diakses lewat API dan export BigQuery."
+ ],
+ "sumber": "Google Search Central",
+ "tanggal": "9 Des 2026",
+ "status": "Sudah rilis",
+ "foto": {
+  "url": "https://images.unsplash.com/photo-1741796127170-eacd847682e7?fm=jpg&q=80&w=2400",
+  "kredit": "Logan Voss / Unsplash",
+  "jenis": "stok"
+ },
+ "gambar": {
+  "jenis": "grafik",
+  "teks": [
+   "Search Console",
+   "Impressions",
+   "Clicks",
+   "CTR",
+   ""
+  ]
+ },
+ "caption": "Google membuka data AI Overviews dan AI Mode serta platform properties di Search Console API.\n\n• Lewat scope baru generativeAi di Search Analytics API, situs bisa menarik click, impression, dan CTR dari AI Overviews dan AI Mode di Search, serta fitur generative AI di Discover. Data tersedia mundur sampai 18 Mei 2026; average position dan rincian per query tidak termasuk.\n• Platform properties untuk konten YouTube, Instagram, TikTok, dan X kini juga bisa diakses lewat API dan bulk data export ke BigQuery. Menambah atau menghapus platform properties belum didukung.\n• Artinya buat marketer: data performa dari AI Overviews dan AI Mode kini bisa ditarik otomatis ke report sendiri lewat API, tanpa unduh manual.\n\nStatus: sudah tersedia, diumumkan Google 9 Des 2026.\n\nSumber: Google Search Central Blog: https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms; Search Engine Roundtable: https://www.seroundtable.com/google-sc-ai-api-access-42726.html\nFoto ilustrasi: Logan Voss / Unsplash\n\nFollow Brainwork.id untuk update marketing dan AI tiap hari.\n#SearchConsole #SEO #DigitalMarketing"
+}
