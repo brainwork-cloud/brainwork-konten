@@ -8,6 +8,8 @@ Versi 2 · 19 Okt 2026 · pemilik: Naufal · admin: Nazwa
 - Audiens: pemilik UMKM, marketer/social media manager, freelancer, mahasiswa marketing, usia 20–40.
 
 ## 2. Pilar konten & porsi per minggu
+> PERUBAHAN 10 DES 2026 (keputusan Naufal setelah evaluasi total, mengalahkan porsi lama): Instagram 4 konten per pekan = 3 Reels wajah + suara Naufal bergaya bukti visual ala @bims_stagram (Selasa, Kamis, Sabtu 19:00) + 1 carousel (Jumat 11:00). Threads 3 per pekan, satu di antaranya cerita membangun mesin konten pakai AI. Reels Motion dihentikan; rekaman tidak masuk = slot kosong. Tujuan uang akun ini: endorsement dan undangan pembicara; affiliate menyusul. Brainwork.id: 3 berita per pekan, pilihan konten mengikuti audiens @nopal.brainwork (bukan menyederhanakan bahasa). Rincian: `prompts/1-perencana.md`, `prompts/2-produser.md` bagian 0a-2, `prompts/5-redaktur-portal.md`.
+
 | Pilar | Porsi | Format utama | Contoh |
 |---|---|---|---|
 | EVERGREEN | 20% | Carousel, Talking Head, Reels Faceless (VO Naufal + B-roll agen), Reels Motion | Setting IG/Meta Ads, tools AI, website berguna, checklist, cara bangun akun sosial media organik (Talking Head) |
