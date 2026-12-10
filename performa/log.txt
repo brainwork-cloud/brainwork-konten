@@ -1,9 +1,9 @@
-Mulai 2026-12-10 08:45 WIB (Senin = segarkan semua insight: False)
-nopal-ig: 103 posting, followers 208857 | 
+Mulai 2026-12-10 18:34 WIB (Senin = segarkan semua insight: False)
+nopal-ig: 102 posting, followers 208840 | 
 nopal-fb: /posts tidak terbaca ((#10) This endpoint requires the 'pages_read_user_content' permission or the 'Pa)
 nopal-fb: /published_posts tidak terbaca ((#10) This endpoint requires the 'pages_read_user_content' permission or the 'Pa)
-nopal-fb: 63 posting (Reels 100), followers 43958 | hanya posting yang diterbitkan mesin konten (daftar posting Page butuh izin pages_read_user_content); views 61 posting tidak tersedia
-portal-ig: 61 posting, followers 4222 | 
+nopal-fb: 65 posting (Reels 100), followers 43954 | hanya posting yang diterbitkan mesin konten (daftar posting Page butuh izin pages_read_user_content); views 63 posting tidak tersedia
+portal-ig: 61 posting, followers 4221 | 
 portal-fb: /posts tidak terbaca ((#10) This endpoint requires the 'pages_read_user_content' permission or the 'Pa)
 portal-fb: /published_posts tidak terbaca ((#10) This endpoint requires the 'pages_read_user_content' permission or the 'Pa)
 portal-fb: 48 posting (Reels 17), followers 0 | hanya posting yang diterbitkan mesin konten (daftar posting Page butuh izin pages_read_user_content); views 16 posting tidak tersedia
@@ -14,4 +14,4 @@ sk-en-yt: 15 video dari feed (skalarium english)
 sk-id-ig: 50 posting publik, followers 6
 sk-en-ig: 50 posting publik, followers 3
 Issue data #1: 9 komentar diperbarui
-Selesai: 866 konten. nopal-ig=OK, nopal-threads=OK, nopal-yt=SEBAGIAN, nopal-tiktok=TIDAK TERSEDIA, nopal-fb=SEBAGIAN, portal-fb=SEBAGIAN, portal-ig=OK, sk-id-ig=SEBAGIAN, sk-id-fb=TIDAK TERSEDIA, sk-id-yt=SEBAGIAN, sk-id-tiktok=TIDAK TERSEDIA, sk-en-ig=SEBAGIAN, sk-en-fb=TIDAK TERSEDIA, sk-en-yt=SEBAGIAN, sk-en-tiktok=TIDAK TERSEDIA
+Selesai: 871 konten. nopal-ig=OK, nopal-threads=OK, nopal-yt=SEBAGIAN, nopal-tiktok=TIDAK TERSEDIA, nopal-fb=SEBAGIAN, portal-fb=SEBAGIAN, portal-ig=OK, sk-id-ig=SEBAGIAN, sk-id-fb=TIDAK TERSEDIA, sk-id-yt=SEBAGIAN, sk-id-tiktok=TIDAK TERSEDIA, sk-en-ig=SEBAGIAN, sk-en-fb=TIDAK TERSEDIA, sk-en-yt=SEBAGIAN, sk-en-tiktok=TIDAK TERSEDIA
