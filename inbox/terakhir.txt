@@ -1,2 +1,5 @@
-27 file di inbox
-selesai: 0 file diimpor, 0 gagal
+30 file di inbox
+masuk: portal__PT-261211-01__202612110629.json -> portal/PT-261211-01.json
+masuk: queue__PT-261211-01__facebook_portal__202612110629.json -> queue/PT-261211-01__facebook_portal.json
+masuk: queue__PT-261211-01__instagram_portal__202612110629.json -> queue/PT-261211-01__instagram_portal.json
+selesai: 3 file diimpor, 0 gagal
