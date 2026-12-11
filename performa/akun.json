@@ -1,5 +1,5 @@
 {
-"diperbarui": "2026-12-10 18:34 WIB",
+"diperbarui": "2026-12-11 11:47 WIB",
 "rows": [
 {
 "kode": "nopal-ig",
@@ -8,9 +8,9 @@
 "akun": "@nopal.brainwork",
 "posting": "Otomatis (Penerbit IG)",
 "plan": "Tab Antrian",
-"followers": 208840,
-"posting_total": 442,
-"konten_tercatat": 102,
+"followers": 208808,
+"posting_total": 446,
+"konten_tercatat": 104,
 "status": "OK",
 "catatan": "lengkap: views, reach, likes, komentar, save, share",
 "id_kanal": ""
@@ -22,7 +22,7 @@
 "akun": "@nopal.brainwork",
 "posting": "Otomatis",
 "plan": "Tab Antrian",
-"followers": 10108,
+"followers": 10112,
 "posting_total": null,
 "konten_tercatat": 148,
 "status": "OK",
@@ -66,9 +66,9 @@
 "plan": "Tab Antrian",
 "followers": 43954,
 "posting_total": null,
-"konten_tercatat": 65,
+"konten_tercatat": 67,
 "status": "SEBAGIAN",
-"catatan": "hanya posting yang diterbitkan mesin konten (daftar posting Page butuh izin pages_read_user_content); views 63 posting tidak tersedia",
+"catatan": "hanya posting yang diterbitkan mesin konten (daftar posting Page butuh izin pages_read_user_content); views 65 posting tidak tersedia",
 "id_kanal": ""
 },
 {
@@ -80,7 +80,7 @@
 "plan": "Tab Portal",
 "followers": 0,
 "posting_total": null,
-"konten_tercatat": 48,
+"konten_tercatat": 49,
 "status": "SEBAGIAN",
 "catatan": "hanya posting yang diterbitkan mesin konten (daftar posting Page butuh izin pages_read_user_content); views 16 posting tidak tersedia",
 "id_kanal": ""
@@ -92,9 +92,9 @@
 "akun": "@brainwork.id",
 "posting": "Otomatis (mirror portal)",
 "plan": "Tab Portal",
-"followers": 4221,
-"posting_total": 171,
-"konten_tercatat": 61,
+"followers": 4219,
+"posting_total": 173,
+"konten_tercatat": 62,
 "status": "OK",
 "catatan": "lengkap: views, reach, likes, komentar, save, share",
 "id_kanal": ""
@@ -192,7 +192,7 @@
 "plan": "Mesin Skalarium",
 "followers": null,
 "posting_total": null,
-"konten_tercatat": 98,
+"konten_tercatat": 99,
 "status": "SEBAGIAN",
 "catatan": "views dan likes 15 video terbaru dari feed publik; subscriber dan reach butuh izin baca YouTube",
 "id_kanal": "UC_vdJ5nU1A2RXhmQ2_BeNVg"
