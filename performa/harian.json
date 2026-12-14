@@ -1,5 +1,5 @@
 {
-"diperbarui": "2026-12-13 17:18 WIB",
+"diperbarui": "2026-12-14 09:40 WIB",
 "rows": [
 {
 "kode": "nopal-ig",
@@ -941,18 +941,18 @@
 "kode": "nopal-ig",
 "akun": "@nopal.brainwork",
 "tanggal": "2026-12-11",
-"reach": 716,
-"followers_baru": 0,
-"views": 1263,
+"reach": 717,
+"followers_baru": 23,
+"views": 1264,
 "vv": 2
 },
 {
 "kode": "nopal-ig",
 "akun": "@nopal.brainwork",
 "tanggal": "2026-12-12",
-"reach": 66,
+"reach": 389,
 "followers_baru": 0,
-"views": 100,
+"views": 686,
 "vv": 2
 },
 {
@@ -1904,9 +1904,9 @@
 "kode": "portal-ig",
 "akun": "@brainwork.id",
 "tanggal": "2026-12-12",
-"reach": 0,
+"reach": 4,
 "followers_baru": 0,
-"views": 0,
+"views": 17,
 "vv": 2
 }
 ]
