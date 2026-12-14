@@ -1,2 +1,4 @@
-0 file di inbox
-selesai: 0 file diimpor, 0 gagal
+2 file di inbox
+masuk: queue__BW-261215-01__threads__202612141238.json -> queue/BW-261215-01__threads.json
+masuk: queue__BW-261217-01__threads__202612141238.json -> queue/BW-261217-01__threads.json
+selesai: 2 file diimpor, 0 gagal
