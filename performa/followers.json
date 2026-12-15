@@ -1,5 +1,5 @@
 {
-"diperbarui": "2026-12-14 17:59 WIB",
+"diperbarui": "2026-12-15 15:57 WIB",
 "rows": [
 {
 "kode": "nopal-fb",
@@ -332,6 +332,12 @@
 "followers": 43939
 },
 {
+"kode": "nopal-fb",
+"akun": "Page Nopal Brainwork",
+"tanggal": "2026-12-15",
+"followers": 43934
+},
+{
 "kode": "nopal-ig",
 "akun": "@nopal.brainwork",
 "tanggal": "2026-10-21",
@@ -660,6 +666,12 @@
 "akun": "@nopal.brainwork",
 "tanggal": "2026-12-14",
 "followers": 208714
+},
+{
+"kode": "nopal-ig",
+"akun": "@nopal.brainwork",
+"tanggal": "2026-12-15",
+"followers": 208667
 },
 {
 "kode": "nopal-threads",
@@ -992,6 +1004,12 @@
 "followers": 10149
 },
 {
+"kode": "nopal-threads",
+"akun": "@nopal.brainwork",
+"tanggal": "2026-12-15",
+"followers": 10163
+},
+{
 "kode": "portal-fb",
 "akun": "Page Brainwork.id",
 "tanggal": "2026-10-21",
@@ -1319,6 +1337,12 @@
 "kode": "portal-fb",
 "akun": "Page Brainwork.id",
 "tanggal": "2026-12-14",
+"followers": 0
+},
+{
+"kode": "portal-fb",
+"akun": "Page Brainwork.id",
+"tanggal": "2026-12-15",
 "followers": 0
 },
 {
@@ -1652,6 +1676,12 @@
 "followers": 4217
 },
 {
+"kode": "portal-ig",
+"akun": "@brainwork.id",
+"tanggal": "2026-12-15",
+"followers": 4211
+},
+{
 "kode": "sk-en-ig",
 "akun": "@skalarium.en",
 "tanggal": "2026-10-21",
@@ -1979,6 +2009,12 @@
 "kode": "sk-en-ig",
 "akun": "@skalarium.en",
 "tanggal": "2026-12-14",
+"followers": 3
+},
+{
+"kode": "sk-en-ig",
+"akun": "@skalarium.en",
+"tanggal": "2026-12-15",
 "followers": 3
 },
 {
@@ -2309,6 +2345,12 @@
 "kode": "sk-id-ig",
 "akun": "@skalarium",
 "tanggal": "2026-12-14",
+"followers": 6
+},
+{
+"kode": "sk-id-ig",
+"akun": "@skalarium",
+"tanggal": "2026-12-15",
 "followers": 6
 }
 ]
