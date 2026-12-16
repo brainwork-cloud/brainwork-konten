@@ -1,5 +1,5 @@
 {
-"diperbarui": "2026-12-16 12:15 WIB",
+"diperbarui": "2026-12-16 17:18 WIB",
 "rows": [
 {
 "kode": "nopal-ig",
@@ -8,7 +8,7 @@
 "akun": "@nopal.brainwork",
 "posting": "Otomatis (Penerbit IG)",
 "plan": "Tab Antrian",
-"followers": 208651,
+"followers": 208644,
 "posting_total": 447,
 "konten_tercatat": 103,
 "status": "OK",
@@ -22,7 +22,7 @@
 "akun": "@nopal.brainwork",
 "posting": "Otomatis",
 "plan": "Tab Antrian",
-"followers": 10169,
+"followers": 10173,
 "posting_total": null,
 "konten_tercatat": 150,
 "status": "OK",
@@ -64,7 +64,7 @@
 "akun": "Page Nopal Brainwork",
 "posting": "Mirror dihentikan, menunggu keputusan",
 "plan": "Tab Antrian",
-"followers": 43926,
+"followers": 43923,
 "posting_total": null,
 "konten_tercatat": 86,
 "status": "SEBAGIAN",
@@ -107,8 +107,8 @@
 "posting": "Otomatis (mesin konten)",
 "plan": "Mesin Skalarium",
 "followers": 6,
-"posting_total": 112,
-"konten_tercatat": 112,
+"posting_total": 113,
+"konten_tercatat": 113,
 "status": "SEBAGIAN",
 "catatan": "angka publik (followers, likes, komentar) 50 posting terbaru; views, reach, save butuh token Skalarium",
 "id_kanal": ""
