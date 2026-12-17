@@ -1,1 +1,22 @@
-{"id": "BW-261217-01", "platform": "threads", "publish_at": "2026-12-17T08:00:00+07:00", "status": "approved", "posts": ["Naskah video 60 detik nggak dimulai dari tips. Dimulai dari 1 pertanyaan yang bikin orang penasaran.\nIni cara aku pakai AI buat nyiapin naskah Reels yang tiap kalimatnya ada buktinya.", "1. Ubah topik jadi pertanyaan. Prompt: \"Ubah topik ini jadi 3 pertanyaan yang bikin orang penasaran di 3 detik pertama. Maks 10 kata.\"\nContoh fiktif: topik jam posting jadi \"Jam posting kamu selama ini salah?\"", "2. Minta urutan bukti. Prompt: \"Pecah jadi 5 kalimat. Tiap kalimat tulis: yang diucapkan, visual yang membuktikannya, dan link sumbernya.\"\nVisualnya bisa halaman situs asli, angka bersumber, atau perbandingan sebelum-sesudah.", "3. Cek manual. Tiap link aku buka sendiri. Kalau sumbernya nggak ada atau isinya beda, kalimatnya aku buang. AI kadang ngasih link yang nggak ada.\nKamu biasanya mulai bikin naskah dari mana?"]}
+{
+  "id": "BW-261217-01",
+  "platform": "threads",
+  "publish_at": "2026-12-17T08:00:00+07:00",
+  "status": "posted",
+  "posts": [
+    "Naskah video 60 detik nggak dimulai dari tips. Dimulai dari 1 pertanyaan yang bikin orang penasaran.\nIni cara aku pakai AI buat nyiapin naskah Reels yang tiap kalimatnya ada buktinya.",
+    "1. Ubah topik jadi pertanyaan. Prompt: \"Ubah topik ini jadi 3 pertanyaan yang bikin orang penasaran di 3 detik pertama. Maks 10 kata.\"\nContoh fiktif: topik jam posting jadi \"Jam posting kamu selama ini salah?\"",
+    "2. Minta urutan bukti. Prompt: \"Pecah jadi 5 kalimat. Tiap kalimat tulis: yang diucapkan, visual yang membuktikannya, dan link sumbernya.\"\nVisualnya bisa halaman situs asli, angka bersumber, atau perbandingan sebelum-sesudah.",
+    "3. Cek manual. Tiap link aku buka sendiri. Kalau sumbernya nggak ada atau isinya beda, kalimatnya aku buang. AI kadang ngasih link yang nggak ada.\nKamu biasanya mulai bikin naskah dari mana?"
+  ],
+  "result": {
+    "ids": [
+      "18654553114035325",
+      "18349981201259128",
+      "18112605707347289",
+      "18122429342083565"
+    ],
+    "url": "https://www.threads.com/@nopal.brainwork/post/DhB9EE-FMLe"
+  },
+  "posted_at": "2026-12-17T01:04:21.321590+00:00"
+}
