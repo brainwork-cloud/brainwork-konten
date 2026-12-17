@@ -1,4 +1,2 @@
-gdown --folder gagal: Failed to download the following files:
-- /tmp/tmpzp_kfp8g/aset-BW-261207-03_06.jpg
 0 file di inbox
 selesai: 0 file diimpor, 0 gagal
