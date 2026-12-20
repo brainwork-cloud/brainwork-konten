@@ -1,0 +1,23 @@
+{
+ "id": "PT-261221-01",
+ "format": "carousel",
+ "kategori": "AI",
+ "judul": "Meta rilis **Muse Video 2**: bikin klip video hingga 30 detik lengkap dengan audio",
+ "ringkas": [
+  "Muse Video 2 membuat klip hingga 30 detik dengan audio yang sinkron dengan adegan, dan bisa menggabungkan beberapa adegan jadi satu video.",
+  "Klip bisa diedit di timestamp tertentu, misalnya lighting atau angle kamera, dan diberi referensi gambar atau video agar karakter dan gaya tetap sama.",
+  "Untuk advertiser, Meta menyebut model ini akan dipakai di Advantage+ creative dan Ads Creative Studio; belum ada tanggalnya."
+ ],
+ "slides": [
+  {"judul": "Apa yang baru", "isi": "Muse Video 2 membuat klip hingga 30 detik dengan audio yang sinkron dengan adegan. Satu permintaan bisa jadi video dari beberapa adegan."},
+  {"judul": "Bisa diedit", "isi": "Pilih satu keyframe lalu minta perubahan, misalnya lighting atau angle kamera. Referensi gambar atau video menjaga karakter dan gaya tetap sama."},
+  {"judul": "Muse Image 2", "isi": "Model gambar baru untuk portrait, produk, poster, tempat, dan ilustrasi. Dipakai di Meta AI, termasuk chat Meta AI di WhatsApp dan Messenger."},
+  {"judul": "Untuk advertiser", "isi": "Meta menyebut model ini akan dipakai di Advantage+ creative (gambar) dan Ads Creative Studio (video). Belum ada tanggal rilisnya."}
+ ],
+ "sumber": "Meta Newsroom",
+ "tanggal": "16 Des 2026",
+ "status": "Bertahap",
+ "foto": {"url": "https://images.unsplash.com/photo-1679158321255-940da06b2b69?fm=jpg&q=80&w=2400", "kredit": "Anastase Maragos / Unsplash", "jenis": "stok"},
+ "gambar": {"jenis": "chat-ai", "teks": ["Muse Video 2", "Klip hingga 30 detik", "Audio sinkron", "Muse Image 2", ""]},
+ "caption": "Meta merilis Muse Video 2, model AI yang bisa membuat klip video hingga 30 detik lengkap dengan audio, bersama model gambar Muse Image 2.\n\n• Muse Video 2 membuat klip hingga 30 detik dengan audio yang sinkron dengan adegan. Satu permintaan bisa dijadikan video dari beberapa adegan, klip bisa diperpanjang, dan bagian tertentu bisa diedit (misalnya lighting atau angle kamera). Referensi gambar atau video membantu menjaga karakter dan gaya tetap sama.\n• Muse Image 2 untuk portrait, produk, poster, tempat, dan ilustrasi. Fitur baru ini ada di Muse, Meta AI (termasuk chat Meta AI di WhatsApp, Messenger, dan Instagram Direct), efek video Story di Instagram, dan Edits. Hasil dari Muse dan Meta AI diberi Content Seal, watermark tak terlihat yang membantu melabeli konten sebagai buatan AI.\n• Artinya buat advertiser: Meta menyebut kreator dan pelaku usaha bisa memakainya untuk membuat ads dan konten, dan model ini akan dipakai di Advantage+ creative serta Ads Creative Studio. Meta belum memberi tanggal untuk fitur ads ini.\n\nStatus: bertahap. Meta menyebut fitur ini diperkenalkan mulai 16 Desember 2026 dan akan hadir di lebih banyak tempat di aplikasinya. Belum ada konfirmasi untuk Indonesia.\n\nYang bisa dicoba sekarang: cek fitur pembuatan gambar di chat Meta AI WhatsApp atau efek video baru di Story Instagram, lalu uji untuk draft visual produk.\n\nSudah ada fitur Muse di akunmu?\n\nSumber: Meta Newsroom: https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/\nFoto ilustrasi: Anastase Maragos / Unsplash\n\nFollow Brainwork.id untuk update marketing dan AI tiap hari.\n\n#MetaAI #AItools #DigitalAds"
+}
