@@ -1,5 +1,5 @@
 {
-"diperbarui": "2026-12-20 23:21 WIB",
+"diperbarui": "2026-12-21 09:41 WIB",
 "rows": [
 {
 "kode": "nopal-ig",
@@ -8,7 +8,7 @@
 "akun": "@nopal.brainwork",
 "posting": "Otomatis (Penerbit IG)",
 "plan": "Tab Antrian",
-"followers": 208494,
+"followers": 208481,
 "posting_total": 452,
 "konten_tercatat": 104,
 "status": "OK",
@@ -22,9 +22,9 @@
 "akun": "@nopal.brainwork",
 "posting": "Otomatis",
 "plan": "Tab Antrian",
-"followers": 10220,
+"followers": 10224,
 "posting_total": null,
-"konten_tercatat": 152,
+"konten_tercatat": 153,
 "status": "OK",
 "catatan": "views, likes, balasan, repost",
 "id_kanal": ""
@@ -64,11 +64,11 @@
 "akun": "Page Nopal Brainwork",
 "posting": "Mirror dihentikan, menunggu keputusan",
 "plan": "Tab Antrian",
-"followers": 43894,
+"followers": 43888,
 "posting_total": null,
-"konten_tercatat": 103,
+"konten_tercatat": 106,
 "status": "SEBAGIAN",
-"catatan": "hanya posting yang diterbitkan mesin konten (daftar posting Page butuh izin pages_read_user_content); views 101 posting tidak tersedia",
+"catatan": "hanya posting yang diterbitkan mesin konten (daftar posting Page butuh izin pages_read_user_content); views 104 posting tidak tersedia",
 "id_kanal": ""
 },
 {
@@ -80,7 +80,7 @@
 "plan": "Tab Portal",
 "followers": 0,
 "posting_total": null,
-"konten_tercatat": 51,
+"konten_tercatat": 52,
 "status": "SEBAGIAN",
 "catatan": "hanya posting yang diterbitkan mesin konten (daftar posting Page butuh izin pages_read_user_content); views 16 posting tidak tersedia",
 "id_kanal": ""
@@ -92,9 +92,9 @@
 "akun": "@brainwork.id",
 "posting": "Otomatis (mirror portal)",
 "plan": "Tab Portal",
-"followers": 4205,
-"posting_total": 177,
-"konten_tercatat": 64,
+"followers": 4204,
+"posting_total": 179,
+"konten_tercatat": 65,
 "status": "OK",
 "catatan": "lengkap: views, reach, likes, komentar, save, share",
 "id_kanal": ""
