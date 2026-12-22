@@ -1,5 +1,5 @@
 {
-"diperbarui": "2026-12-22 03:28 WIB",
+"diperbarui": "2026-12-22 11:16 WIB",
 "rows": [
 {
 "kode": "nopal-ig",
@@ -8,7 +8,7 @@
 "akun": "@nopal.brainwork",
 "posting": "Otomatis (Penerbit IG)",
 "plan": "Tab Antrian",
-"followers": 208456,
+"followers": 208447,
 "posting_total": 453,
 "konten_tercatat": 105,
 "status": "OK",
@@ -22,9 +22,9 @@
 "akun": "@nopal.brainwork",
 "posting": "Otomatis",
 "plan": "Tab Antrian",
-"followers": 10233,
+"followers": 10237,
 "posting_total": null,
-"konten_tercatat": 153,
+"konten_tercatat": 154,
 "status": "OK",
 "catatan": "views, likes, balasan, repost",
 "id_kanal": ""
@@ -64,11 +64,11 @@
 "akun": "Page Nopal Brainwork",
 "posting": "Mirror dihentikan, menunggu keputusan",
 "plan": "Tab Antrian",
-"followers": 43885,
+"followers": 43884,
 "posting_total": null,
-"konten_tercatat": 109,
+"konten_tercatat": 110,
 "status": "SEBAGIAN",
-"catatan": "hanya posting yang diterbitkan mesin konten (daftar posting Page butuh izin pages_read_user_content); views 107 posting tidak tersedia",
+"catatan": "hanya posting yang diterbitkan mesin konten (daftar posting Page butuh izin pages_read_user_content); views 108 posting tidak tersedia",
 "id_kanal": ""
 },
 {
@@ -92,7 +92,7 @@
 "akun": "@brainwork.id",
 "posting": "Otomatis (mirror portal)",
 "plan": "Tab Portal",
-"followers": 4205,
+"followers": 4204,
 "posting_total": 179,
 "konten_tercatat": 65,
 "status": "OK",
@@ -193,8 +193,8 @@
 "followers": null,
 "posting_total": null,
 "konten_tercatat": 103,
-"status": "SEBAGIAN",
-"catatan": "views dan likes 15 video terbaru dari feed publik; subscriber dan reach butuh izin baca YouTube",
+"status": "GAGAL",
+"catatan": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC_vdJ5nU1A2RXhmQ2_BeNVg",
 "id_kanal": "UC_vdJ5nU1A2RXhmQ2_BeNVg"
 },
 {
