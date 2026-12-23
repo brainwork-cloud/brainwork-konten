@@ -13,6 +13,7 @@ Spec edit (ditulis agen Produser):
   "audio": "rekaman/BW-261014-01/vo.m4a",          # faceless: file voice over
   "broll": ["rekaman/BW-261014-01/layar1.mp4"],    # faceless: rekaman layar, urut
   "camera": "rekaman/BW-261014-01/kamera.mp4",     # talking_head: video + suara
+  "vo_isi": {"kalimat": ["...", "..."]},           # talking_head: kamera.mp4 hanya berisi PEMBUKA + jeda diam + PENUTUP; isi diucapkan suara clone (lihat vo_isi.py)
   "hook": "Matiin 1 setting ini",       # teks besar 3 detik pertama (<= 6 kata)
   "highlight_words": ["pixel", "gratis"],          # kata yang diberi warna emas di subtitle
   "cut_silence": true,                  # buang jeda > 0.6 dtk
@@ -416,6 +417,12 @@ def main():
         raise
     except Exception as e:
         print("peringatan: persiapan foto gagal:", type(e).__name__, e)
+    vo_words, vo_warns = None, []
+    if mode == "talking_head" and spec.get("vo_isi") and not words_override:   # Naufal hanya merekam pembuka + penutup; isi = suara clone (vo_isi.py)
+        import vo_isi
+        _gl = load_glossary()
+        _pr = ("Video edukasi digital marketing berbahasa Indonesia. Istilah: " + ", ".join(_gl["terms"]) + ".") if spec.get("whisper_prompt", True) and _gl.get("terms") else None
+        spec["camera"], vo_words, vo_warns = vo_isi.susun(spec, P, tmp, out_dir, transcribe, _pr)
     src_audio = P(spec["audio"] if mode == "faceless" else spec["camera"])
     wav = os.path.join(tmp, "a.wav")
     run(["ffmpeg", "-y", "-i", src_audio, "-vn", "-ac", "1", "-ar", "16000", wav])
@@ -425,7 +432,7 @@ def main():
     prompt = None
     if spec.get("whisper_prompt", True) and gl.get("terms"):
         prompt = "Video edukasi digital marketing berbahasa Indonesia. Istilah: " + ", ".join(gl["terms"]) + "."
-    words = json.load(open(words_override)) if words_override else transcribe(wav, prompt)
+    words = json.load(open(words_override)) if words_override else (vo_words or transcribe(wav, prompt))
     # _words.json = hasil mentah Whisper (untuk diperiksa); koreksi dipakai untuk subtitle dan pemicu sisipan
     json.dump(words, open(os.path.join(out_dir, f"{spec['id']}_words.json"), "w"), ensure_ascii=False)
     words = apply_fix(words, {**gl.get("fix", {}), **spec.get("fix", {})})
@@ -476,7 +483,7 @@ def main():
              "-c:a", "aac", "-b:a", "160k", os.path.join(tmp, "main.mp4")])
 
     # sisipan B-roll (talking head)
-    cuts, warns = [], []
+    cuts, warns = [], list(vo_warns)
     for c in spec.get("cutaways", []):
         st = c.get("at")
         if st is None and c.get("after_word"):
