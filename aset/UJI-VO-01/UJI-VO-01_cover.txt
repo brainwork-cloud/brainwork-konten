@@ -1,0 +1,4 @@
+wajah tampil: 0-9.4 dtk dan 29.3-33.6 dtk
+   9.4 dtk | 10.2 dtk | ed_judul | 
+  19.6 dtk |  6.4 dtk | ed_banding | 
+  25.9 dtk |  3.4 dtk | ed_daftar | 

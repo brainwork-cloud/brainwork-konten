@@ -1,0 +1,4 @@
+zoom pelan: 0.0-9.4 dtk, 29.3-33.6 dtk
+snap zoom 'AI' 6.1 dtk
+snap zoom 'Follow' 29.6 dtk
+415 dari 1009 frame diubah
