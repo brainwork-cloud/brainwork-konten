@@ -1,0 +1,30 @@
+{
+ "id": "PT-261228-01",
+ "format": "motion",
+ "kategori": "ADS",
+ "judul": "Tool AI Google Ads kini bisa terjemahkan campaign Search berbahasa Inggris ke **Bahasa Indonesia**",
+ "ringkas": [
+  "AI campaign translation tool (beta) kini punya 32 pilihan bahasa target, naik dari 10, termasuk Bahasa Indonesia.",
+  "Hanya untuk campaign Search berbahasa Inggris (AS) yang aktif atau paused; campaign asli tidak diubah.",
+  "Hasilnya campaign baru berstatus paused; budget dan bid disalin apa adanya tanpa konversi mata uang."
+ ],
+ "sumber": "Search Engine Roundtable & PPC Land",
+ "tanggal": "23 Des 2026",
+ "status": "Masih uji coba",
+ "foto": {
+  "url": "https://images.unsplash.com/photo-1666884257245-7bfcf6e4fc1e?fm=jpg&q=80&w=2400",
+  "kredit": "Fahrul Razi / Unsplash",
+  "jenis": "stok"
+ },
+ "gambar": {
+  "jenis": "dashboard-ads",
+  "teks": [
+   "Google Ads",
+   "Search",
+   "Translation",
+   "Paused",
+   ""
+  ]
+ },
+ "caption": "Tool AI Google Ads kini bisa menerjemahkan campaign Search berbahasa Inggris ke Bahasa Indonesia.\n\n• AI campaign translation tool (beta, sebelumnya bernama AI campaign localization tool) kini punya 32 pilihan bahasa target, naik dari 10. Tambahannya antara lain Bahasa Indonesia, Melayu, Thai, Jepang, Korea, dan Arab.\n• Tool ini hanya untuk campaign Search dengan bahasa sumber Inggris (AS) yang berstatus aktif atau paused. Campaign asli tidak diubah; hasil terjemahan dibuat sebagai campaign baru yang secara default berstatus paused.\n• Budget dan bid disalin apa adanya tanpa konversi mata uang.\n• Artinya buat advertiser: campaign berbahasa Inggris bisa digandakan ke bahasa lain lewat menu Tools > Translation, lalu hasil terjemahan serta budget diperiksa dulu sebelum campaign dinyalakan.\n\nStatus: masih beta (uji coba). Dilaporkan Search Engine Roundtable (23 Des 2026) dan PPC Land. Daftar 32 bahasa belum ada konfirmasi di halaman resmi yang bisa dibuka; salinan Google Ads Help yang terbaca masih memuat 10 bahasa.\n\nAda yang sudah melihat tool ini di akun Google Ads?\n\nSumber: Search Engine Roundtable: https://www.seroundtable.com/google-ads-expands-ai-campaign-translation-42840.html; PPC Land: https://ppc.land/googles-ad-translator-learns-22-new-languages-it-still-only-reads-english/; Google Ads Help: https://support.google.com/google-ads/answer/17218209\nFoto ilustrasi: Fahrul Razi / Unsplash\n\nFollow Brainwork.id untuk update marketing dan AI tiap hari.\n#GoogleAds #DigitalAds #AI"
+}
