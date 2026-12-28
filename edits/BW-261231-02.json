@@ -1,0 +1,178 @@
+{
+ "id": "BW-261231-02",
+ "mode": "talking_head",
+ "camera": "rekaman/BW-261231-02/kamera.mp4",
+ "sources": {
+  "rekaman/BW-261231-02/kamera.mp4": "1FpVZthb0Ut39hYOHMgy1B3H0Oi3RVKOf"
+ },
+ "hook": "3 perubahan Instagram 2026",
+ "highlight_words": [
+  "repost",
+  "label",
+  "jangkauan"
+ ],
+ "cut_silence": true,
+ "outro": "Follow @nopal.brainwork buat tips iklan & AI",
+ "vo_isi": {
+  "kalimat": [
+   "Pertama, akhir April, akun yang kebanyakan isinya repost nggak direkomendasikan lagi.",
+   "Sekarang berlaku juga buat foto dan carousel, bukan cuma video.",
+   {
+    "ucap": "Jadi pastikan sebagian besar post tiga puluh hari terakhir buatanmu sendiri.",
+    "teks": "Jadi pastikan sebagian besar post 30 hari terakhir buatanmu sendiri."
+   },
+   {
+    "ucap": "Kedua, awal Desember, konten AI realistis tanpa label nggak direkomendasikan.",
+    "teks": "Kedua, awal Desember, konten AI realistis tanpa label nggak direkomendasikan."
+   },
+   {
+    "ucap": "Kalau pakai AI yang kelihatan asli, tandai biar muncul label ei-ai info.",
+    "teks": "Kalau pakai AI yang kelihatan asli, tandai biar muncul label AI info."
+   },
+   {
+    "ucap": "Ketiga, November, Instagram rilis content protection buat kreator yang memenuhi syarat.",
+    "teks": "Ketiga, November, Instagram rilis content protection buat kreator yang memenuhi syarat."
+   },
+   "Video yang di-repost orang bisa kamu pantau, sembunyikan, atau kasih link kredit."
+  ]
+ },
+ "close_from_word": "link kredit",
+ "cover": [
+  {
+   "from_word": "jangkauanmu",
+   "scene": {
+    "type": "ed_judul",
+    "no": 1,
+    "total": 3,
+    "label": "Repost",
+    "kicker": "akhir April",
+    "judul": "Akun **kebanyakan repost**",
+    "aksen": "tidak direkomendasikan lagi",
+    "foto": {
+     "url": "https://images.unsplash.com/photo-1759215524547-6aa9692ceea2?fm=jpg&q=80&w=2400",
+     "kredit": "Swello / Unsplash",
+     "jenis": "stok"
+    },
+    "tag": "Foto ilustrasi"
+   }
+  },
+  {
+   "from_word": "direkomendasikan lagi",
+   "scene": {
+    "type": "ed_situs",
+    "no": 1,
+    "total": 3,
+    "label": "Sumber resmi",
+    "judul": "Foto & carousel **ikut dihitung**",
+    "situs": "https://creators.instagram.com/blog/rewarding-original-creators-on-instagram",
+    "url_tampil": "creators.instagram.com/blog",
+    "tag": "Instagram Creators, 30 Apr 2026"
+   }
+  },
+  {
+   "from_word": "cuma video",
+   "scene": {
+    "type": "ed_angka",
+    "no": 1,
+    "total": 3,
+    "label": "Biar aman",
+    "kicker": "cek",
+    "angka": "30",
+    "satuan": "hari terakhir",
+    "judul": "Mayoritas **buatan sendiri**",
+    "aksen": "dihitung bergulir"
+   }
+  },
+  {
+   "from_word": "buatanmu sendiri",
+   "scene": {
+    "type": "ed_judul",
+    "no": 2,
+    "total": 3,
+    "label": "Label AI",
+    "kicker": "awal Desember",
+    "judul": "AI realistis **wajib label**",
+    "aksen": "tanpa label tidak direkomendasikan",
+    "foto": {
+     "url": "https://images.unsplash.com/photo-1744640326166-433469d102f2?fm=jpg&q=80&w=2400",
+     "kredit": "Immo Wegmann / Unsplash",
+     "jenis": "stok"
+    },
+    "tag": "Foto ilustrasi"
+   }
+  },
+  {
+   "from_word": "tanpa label",
+   "scene": {
+    "type": "ed_judul",
+    "no": 2,
+    "total": 3,
+    "label": "Caranya",
+    "kicker": "kelihatan asli?",
+    "judul": "Tandai **AI info**",
+    "aksen": "keliru dinilai? ajukan review"
+   }
+  },
+  {
+   "from_word": "AI info",
+   "scene": {
+    "type": "ed_judul",
+    "no": 3,
+    "total": 3,
+    "label": "Content protection",
+    "kicker": "November",
+    "judul": "Lindungi **video aslimu**",
+    "aksen": "untuk kreator yang memenuhi syarat",
+    "foto": {
+     "url": "https://images.unsplash.com/photo-1679158321255-940da06b2b69?fm=jpg&q=80&w=2400",
+     "kredit": "Anastase Maragos / Unsplash",
+     "jenis": "stok"
+    },
+    "tag": "Foto ilustrasi"
+   }
+  },
+  {
+   "from_word": "memenuhi syarat",
+   "scene": {
+    "type": "ed_daftar",
+    "no": 3,
+    "total": 3,
+    "label": "Pilihannya",
+    "judul": "Kalau ketemu **salinan**",
+    "items": [
+     "Track: pantau dulu",
+     "Hide: sembunyikan",
+     "Credit link: arahkan ke videomu"
+    ]
+   }
+  }
+ ],
+ "pil": [
+  {
+   "from_word": "berubah",
+   "teks": "berubah banyak",
+   "sisi": "kanan"
+  },
+  {
+   "from_word": "Save",
+   "teks": "save dulu",
+   "sisi": "kiri"
+  }
+ ],
+ "efek_wajah": {
+  "zoom": true,
+  "snap": [
+   "2026",
+   "Save"
+  ],
+  "chat": [
+   {
+    "from_word": "banyak",
+    "teks": "apa aja tuh?",
+    "dari": "kamu",
+    "dur": 2.4
+   }
+  ]
+ },
+ "_catatan": "Produser 28 Des 2026. Sumber: creators.instagram.com rewarding-original-creators (30 Apr 2026), about.fb.com Meta Newsroom update 2 Des 2026, creators.instagram.com introducing-content-protection (17 Nov 2026)."
+}

@@ -1,0 +1,199 @@
+{
+ "id": "BW-261229-02",
+ "mode": "talking_head",
+ "camera": "rekaman/BW-261229-02/kamera.mp4",
+ "sources": {
+  "rekaman/BW-261229-02/kamera.mp4": "1lUFD-KAojZr4iAVcNasGp4UjPwU-1Syk"
+ },
+ "hook": "Hari ke-860, aturan AI baru",
+ "highlight_words": [
+  "AI",
+  "label",
+  "follower"
+ ],
+ "cut_silence": true,
+ "outro": "Follow @nopal.brainwork buat tips iklan & AI",
+ "fix": {
+  "tampal label": "tanpa label",
+  "real sekarang": "Reels sekarang"
+ },
+ "vo_isi": {
+  "kalimat": [
+   {
+    "ucap": "Sejak dua Desember, Instagram nggak lagi merekomendasikan konten AI realistis tanpa label.",
+    "teks": "Sejak 2 Desember, Instagram nggak lagi merekomendasikan konten AI realistis tanpa label."
+   },
+   "Artinya post itu bisa nggak sampai ke orang baru.",
+   "Jadi video animasi tanpa wajah aku hentikan.",
+   "Sekarang videoku pakai muka dan suaraku sendiri.",
+   "Bagian yang dibantu AI, termasuk suara di tengah video ini, aku kasih label.",
+   {
+    "ucap": "Views video animasi kemarin kebanyakan empat ratus sampai tujuh ratus saja.",
+    "teks": "Views video animasi kemarin kebanyakan 400 sampai 700 saja."
+   },
+   {
+    "ucap": "Video pakai muka sendiri dapat tujuh ratus sampai seribu enam ratus, lebih tinggi.",
+    "teks": "Video pakai muka sendiri dapat 700 sampai 1.600, lebih tinggi."
+   },
+   {
+    "ucap": "Tapi follower masih turun, rata-rata tiga puluh sehari.",
+    "teks": "Tapi follower masih turun, rata-rata 30 sehari."
+   }
+  ]
+ },
+ "close_from_word": "sehari",
+ "cover": [
+  {
+   "from_word": "kontenku",
+   "scene": {
+    "type": "ed_judul",
+    "no": 1,
+    "total": 3,
+    "label": "Aturan baru",
+    "kicker": "sejak 2 Desember",
+    "judul": "Update resmi **Meta**",
+    "aksen": "Instagram dan Facebook"
+   }
+  },
+  {
+   "from_word": "tanpa label",
+   "scene": {
+    "type": "ed_judul",
+    "no": 1,
+    "total": 3,
+    "label": "Artinya",
+    "kicker": "kalau tanpa label",
+    "judul": "Nggak sampai ke **orang baru**",
+    "aksen": "AI realistis tidak direkomendasikan",
+    "foto": {
+     "url": "https://images.unsplash.com/photo-1759215524547-6aa9692ceea2?fm=jpg&q=80&w=2400",
+     "kredit": "Swello / Unsplash",
+     "jenis": "stok"
+    },
+    "tag": "Foto ilustrasi"
+   }
+  },
+  {
+   "from_word": "orang baru",
+   "scene": {
+    "type": "ed_banding",
+    "no": 2,
+    "total": 3,
+    "label": "Yang kuubah",
+    "judul": "Pakai **muka sendiri**",
+    "kiri": {
+     "foto": null,
+     "ikon": "cross",
+     "tag": "Dulu",
+     "teks": "Animasi tanpa wajah"
+    },
+    "kanan": {
+     "foto": {
+      "url": "https://images.unsplash.com/photo-1679158321255-940da06b2b69?fm=jpg&q=80&w=2400",
+      "kredit": "Anastase Maragos / Unsplash",
+      "jenis": "stok"
+     },
+     "ikon": "check",
+     "tag": "Sekarang",
+     "teks": "Muka dan suara sendiri"
+    }
+   }
+  },
+  {
+   "from_word": "suaraku sendiri",
+   "scene": {
+    "type": "ed_judul",
+    "no": 2,
+    "total": 3,
+    "label": "Label AI",
+    "kicker": "jujur aja",
+    "judul": "Dibantu AI? **Kasih label**",
+    "aksen": "termasuk suara di video ini",
+    "foto": {
+     "url": "https://images.unsplash.com/photo-1744640326166-433469d102f2?fm=jpg&q=80&w=2400",
+     "kredit": "Immo Wegmann / Unsplash",
+     "jenis": "stok"
+    },
+    "tag": "Foto ilustrasi"
+   }
+  },
+  {
+   "from_word": "kasih label",
+   "scene": {
+    "type": "ed_angka",
+    "no": 3,
+    "total": 3,
+    "label": "Hasilnya",
+    "kicker": "video animasi",
+    "angka": "700",
+    "satuan": "views, paling mentok",
+    "judul": "Animasi **tanpa wajah**",
+    "aksen": "kebanyakan 400 sampai 700"
+   }
+  },
+  {
+   "from_word": "saja",
+   "scene": {
+    "type": "ed_banding",
+    "no": 3,
+    "total": 3,
+    "label": "Hasilnya",
+    "judul": "Views **naik**",
+    "kiri": {
+     "foto": null,
+     "ikon": "cross",
+     "tag": "Animasi",
+     "teks": "400-700 views"
+    },
+    "kanan": {
+     "foto": null,
+     "ikon": "chart",
+     "tag": "Muka sendiri",
+     "teks": "700-1.600 views"
+    }
+   }
+  },
+  {
+   "from_word": "lebih tinggi",
+   "scene": {
+    "type": "ed_angka",
+    "no": 3,
+    "total": 3,
+    "label": "Tapi",
+    "kicker": "follower",
+    "angka": "30",
+    "satuan": "turun per hari",
+    "judul": "Follower **masih turun**",
+    "aksen": "rata-rata 15-26 Des"
+   }
+  }
+ ],
+ "pil": [
+  {
+   "from_word": "aturan",
+   "teks": "aturan baru",
+   "sisi": "kanan"
+  },
+  {
+   "from_word": "Follow",
+   "teks": "follow dulu",
+   "sisi": "kiri"
+  }
+ ],
+ "efek_wajah": {
+  "zoom": true,
+  "snap": [
+   "AI",
+   "Follow"
+  ],
+  "chat": [
+   {
+    "from_word": "aturan",
+    "teks": "aturannya apa?",
+    "dari": "kamu",
+    "dur": 2.4
+   }
+  ]
+ },
+ "_catatan": "Produser 28 Des 2026. Angka: performa/konten.json 28 Des (Reels Motion 17 Nov-5 Des vs Reels berwajah 15-23 Des) dan tab Seri (208.667 15 Des ke 208.332 26 Des)."
+}

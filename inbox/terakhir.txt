@@ -1,2 +1,4 @@
-9 file di inbox
-selesai: 0 file diimpor, 0 gagal
+11 file di inbox
+masuk: edits__BW-261229-02__202612281221.json -> edits/BW-261229-02.json
+masuk: edits__BW-261231-02__202612281221.json -> edits/BW-261231-02.json
+selesai: 2 file diimpor, 0 gagal
