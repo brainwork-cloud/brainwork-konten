@@ -1,0 +1,28 @@
+VO isi suara clone (OmniVoice). Pembuka asli 0-9.7 dtk, VO clone 9.7-50.4 dtk, penutup asli sampai 55.6 dtk.
+Pembuka terdengar: Hari ke 860 bangun akun dari nol, Instagram baru ubah aturan soal konten AI, jadi aku ubah cara bikin kontenku.
+Penutup terdengar: Follow, minggu depan aku kabarin hasil kontennya.
+1. 7.1 dtk | mirip 0.99
+   naskah   : Sejak 2 Desember, Instagram nggak lagi merekomendasikan konten AI realistis tanpa label.
+   terdengar: Sejak 2 Desember, Instagram gak lagi merekomendasikan konten AI realistis tanpa label.
+2. 3.6 dtk | mirip 1.00
+   naskah   : Artinya post itu bisa nggak sampai ke orang baru.
+   terdengar: Artinya, post itu bisa nggak sampai ke orang baru.
+3. 3.3 dtk | mirip 1.00
+   naskah   : Jadi video animasi tanpa wajah aku hentikan.
+   terdengar: Jadi video animasi tanpa wajah aku hentikan.
+4. 3.4 dtk | mirip 0.99
+   naskah   : Sekarang videoku pakai muka dan suaraku sendiri.
+   terdengar: Sekarang video ku, pakai muka dan suaraku sendiri.
+5. 5.6 dtk | mirip 1.00
+   naskah   : Bagian yang dibantu AI, termasuk suara di tengah video ini, aku kasih label.
+   terdengar: Bagian yang dibantu AI, termasuk suara di tengah video ini, aku kasih label.
+6. 5.7 dtk | mirip 1.00
+   naskah   : Views video animasi kemarin kebanyakan 400 sampai 700 saja.
+   terdengar: Views video animasi kemarin kebanyakan 400 sampai 700 saja.
+7. 6.2 dtk | mirip 0.94
+   naskah   : Video pakai muka sendiri dapat 700 sampai 1.600, lebih tinggi.
+   terdengar: Video pakai muka sendiri dapat 700 -1600, lebih tinggi.
+8. 4.1 dtk | mirip 0.99
+   naskah   : Tapi follower masih turun, rata-rata 30 sehari.
+   terdengar: Tapi follower masih turun, rata -rata 30 sehari.
+LABEL AI: wajib dinyalakan saat terbit.

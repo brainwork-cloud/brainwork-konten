@@ -1,0 +1,25 @@
+VO isi suara clone (OmniVoice). Pembuka asli 0-7.7 dtk, VO clone 7.7-46.8 dtk, penutup asli sampai 51.6 dtk.
+Pembuka terdengar: Tahun 2026, Instagram berubah banyak, ini 3 hal yang paling mempengaruhi jangkawanmu.
+Penutup terdengar: Save video ini biar 2027 kamu nggak salah langkah.
+1. 6.2 dtk | mirip 0.98
+   naskah   : Pertama, akhir April, akun yang kebanyakan isinya repost nggak direkomendasikan lagi.
+   terdengar: Pertama, akhir April, akun yang kebanyakan isinya ripost, gak direkomendasikan lagi.
+2. 4.2 dtk | mirip 1.00
+   naskah   : Sekarang berlaku juga buat foto dan carousel, bukan cuma video.
+   terdengar: Sekarang berlaku juga buat foto dan carousel. Bukan cuma video.
+3. 5.0 dtk | mirip 0.99
+   naskah   : Jadi pastikan sebagian besar post 30 hari terakhir buatanmu sendiri.
+   terdengar: Jadi pastikan sebagian besar pos 30 hari terakhir buatanmu sendiri.
+4. 5.5 dtk | mirip 0.99
+   naskah   : Kedua, awal Desember, konten AI realistis tanpa label nggak direkomendasikan.
+   terdengar: Kedua, awal december, konten AI realistis tanpa label nggak direkomendasikan.
+5. 4.9 dtk | mirip 1.00
+   naskah   : Kalau pakai AI yang kelihatan asli, tandai biar muncul label AI info.
+   terdengar: Kalau pakai AI yang kelihatan asli, tandai biar muncul label AI Info.
+6. 6.2 dtk | mirip 0.96
+   naskah   : Ketiga, November, Instagram rilis content protection buat kreator yang memenuhi syarat.
+   terdengar: Ketiga, November, Instagram release content protection buat kreator yang memenuhi syarat.
+7. 5.3 dtk | mirip 0.99
+   naskah   : Video yang di-repost orang bisa kamu pantau, sembunyikan, atau kasih link kredit.
+   terdengar: Video yang diripost orang bisa kamu pantau, sembunyikan, atau kasih link kredit.
+LABEL AI: wajib dinyalakan saat terbit.

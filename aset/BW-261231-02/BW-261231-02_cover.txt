@@ -1,0 +1,8 @@
+wajah tampil: 0-7.3 dtk dan 46.3-50.8 dtk
+   7.3 dtk |  6.5 dtk | ed_judul | 
+  13.8 dtk |  4.3 dtk | ed_situs | 
+  18.1 dtk |  5.2 dtk | ed_angka | 
+  23.3 dtk |  4.5 dtk | ed_judul | 
+  27.8 dtk |  6.5 dtk | ed_judul | 
+  34.3 dtk |  6.4 dtk | ed_judul | 
+  40.7 dtk |  5.6 dtk | ed_daftar | 

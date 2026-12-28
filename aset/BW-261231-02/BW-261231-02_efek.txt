@@ -1,0 +1,5 @@
+zoom pelan: 0.0-7.3 dtk, 46.3-50.8 dtk
+snap zoom '2026' 0.8 dtk
+snap zoom 'Save' 46.6 dtk
+chat 3.7-6.1 dtk dari kamu: apa aja tuh?
+356 dari 1524 frame diubah
