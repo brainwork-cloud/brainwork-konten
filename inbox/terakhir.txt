@@ -1,3 +1,2 @@
 2 file di inbox
-masuk: queue__BW-261229-02__instagram__202612291856.json -> queue/BW-261229-02__instagram.json
-selesai: 1 file diimpor, 0 gagal
+selesai: 0 file diimpor, 0 gagal
