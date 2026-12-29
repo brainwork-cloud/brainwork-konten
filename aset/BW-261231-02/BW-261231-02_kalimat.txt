@@ -1,12 +1,12 @@
-durasi akhir: 52.6 dtk (batas 60 dtk; isi 50.8 + penutup 1.8); rekaman asli 51.6 dtk
-[   0.3 -    3.7]  3.4 dtk | Tahun 2026, Instagram berubah banyak,
-[   4.3 -    7.4]  3.1 dtk | ini 3 hal yang paling mempengaruhi jangkawanmu.
-[   8.0 -    9.5]  1.5 dtk | Pertama, akhir April,
-[   9.9 -   13.9]  4.0 dtk | akun yang kebanyakan isinya repost nggak direkomendasikan lagi.
-[  14.3 -   18.2]  3.9 dtk | Sekarang berlaku juga buat foto dan carousel, bukan cuma video.
+durasi akhir: 52.8 dtk (batas 60 dtk; isi 51.0 + penutup 1.8); rekaman asli 51.8 dtk
+[   0.3 -    3.7]  3.4 dtk | Tahun 2026, Instagram berubah banyak.
+[   4.3 -    7.4]  3.1 dtk | Ini 3 hal yang paling mempengaruhi jangkauanmu.
+[   8.0 -    9.6]  1.6 dtk | Pertama, akhir April,
+[  10.0 -   17.6]  7.7 dtk | akun yang kebanyakan isinya repost nggak direkomendasikan lagi. Sekarang berlaku juga buat foto dan carousel, bukan
+[  17.6 -   18.2]  0.6 dtk | cuma video.
 [  18.7 -   23.4]  4.7 dtk | Jadi pastikan sebagian besar post 30 hari terakhir buatanmu sendiri.
-[  23.9 -   29.2]  5.2 dtk | Kedua, awal Desember, konten AI realistis tanpa label nggak direkomendasikan.
-[  29.7 -   36.0]  6.3 dtk | Kalau pakai AI yang kelihatan asli, tandai biar muncul label AI info. Ketiga, November,
-[  36.5 -   43.9]  7.4 dtk | Instagram rilis content protection buat kreator yang memenuhi syarat. Video yang di-repost orang bisa kamu pantau,
-[  44.2 -   46.4]  2.2 dtk | sembunyikan, atau kasih link kredit.
-[  47.1 -   51.2]  4.1 dtk | Save video ini biar 2027 kamu nggak salah langkah.
+[  23.9 -   29.4]  5.5 dtk | Kedua, awal Desember, konten AI realistis tanpa label nggak direkomendasikan.
+[  29.9 -   36.0]  6.2 dtk | Kalau pakai AI yang kelihatan asli, tandai biar muncul label AI info. Ketiga, November,
+[  36.5 -   44.0]  7.5 dtk | Instagram rilis content protection buat kreator yang memenuhi syarat. Video yang di-repost orang bisa kamu pantau,
+[  44.4 -   46.6]  2.3 dtk | sembunyikan, atau kasih link kredit.
+[  47.4 -   51.4]  4.0 dtk | Save video ini biar 2027 kamu nggak salah langkah.
