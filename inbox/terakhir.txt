@@ -1,3 +1,2 @@
 1 file di inbox
-masuk: edits__BW-261231-02__202612291213.json -> edits/BW-261231-02.json
-selesai: 1 file diimpor, 0 gagal
+selesai: 0 file diimpor, 0 gagal
