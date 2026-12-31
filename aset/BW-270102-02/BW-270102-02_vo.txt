@@ -1,0 +1,28 @@
+VO isi suara clone (OmniVoice). Pembuka asli 0-8.2 dtk, VO clone 8.2-53.5 dtk, penutup asli sampai 56.7 dtk.
+Pembuka terdengar: Desember kemarin, tools .ai update gila -gilaan. Ini 3 fitur yang paling kepake buat bikin konten.
+Penutup terdengar: Save dulu, cobain 1 minggu ini.
+1. 4.9 dtk | mirip 1.00
+   naskah   : Pertama, Canva sekarang bisa publish langsung ke YouTube Shorts.
+   terdengar: Pertama, Canva sekarang bisa publish langsung ke YouTube Shorts.
+2. 3.9 dtk | mirip 0.91
+   naskah   : Ada lebih dari 20.000 template khusus Shorts.
+   terdengar: Ada lebih dari 20 ribu template khusus shorts.
+3. 5.5 dtk | mirip 0.94
+   naskah   : Selesai edit, klik Share, pilih YouTube, langsung tayang tanpa download.
+   terdengar: Setelah saya edit, klik share, pilih YouTube, langsung tayang tanpa download.
+4. 5.9 dtk | mirip 1.00
+   naskah   : Kedua, Gemini Live sekarang bisa lihat layar atau kameramu, lalu langsung kerja.
+   terdengar: Kedua, Gemini Live sekarang bisa lihat layar atau kameramu, lalu langsung kerja.
+5. 6.0 dtk | mirip 1.00
+   naskah   : Misalnya bandingin produk di layar, hasilnya langsung disimpan ke Google Docs.
+   terdengar: Misalnya, bandingin produk di layar, hasilnya langsung disimpan ke Google Docs.
+6. 5.6 dtk | mirip 1.00
+   naskah   : Gratis di Android dan iPhone, dan tetap jalan walau aplikasinya kamu tutup.
+   terdengar: Gratis di Android dan iPhone, dan tetap jalan walau aplikasinya kamu tutup.
+7. 6.0 dtk | mirip 1.00
+   naskah   : Ketiga, Gemini di Windows sekarang bisa lihat jendela aplikasi yang kamu bagikan.
+   terdengar: Ketiga, Gemini di Windows sekarang bisa lihat jendela aplikasi yang kamu bagikan.
+8. 5.5 dtk | mirip 0.99
+   naskah   : Buka desainmu, share jendelanya, lalu minta masukan langsung sambil kerja.
+   terdengar: Buka desainmu, share jendelanya, lalu minta masukkan langsung sambil kerja.
+LABEL AI: wajib dinyalakan saat terbit.

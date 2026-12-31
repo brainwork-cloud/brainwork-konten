@@ -1,0 +1,17 @@
+durasi akhir: 57.8 dtk (batas 60 dtk; isi 56.0 + penutup 1.8); rekaman asli 56.7 dtk
+[   0.2 -    8.0]  7.8 dtk | Desember kemarin, tools .ai update gila -gilaan. Ini 3 fitur yang paling kepake buat bikin konten.
+[   8.5 -    9.0]  0.5 dtk | Pertama,
+[   9.4 -   13.2]  3.8 dtk | Canva sekarang bisa publish langsung ke YouTube Shorts.
+[  13.6 -   17.2]  3.6 dtk | Ada lebih dari 20.000 template khusus Shorts.
+[  17.8 -   18.5]  0.7 dtk | Setelah saya edit,
+[  19.1 -   19.6]  0.6 dtk | klik share,
+[  20.1 -   20.8]  0.8 dtk | pilih YouTube,
+[  21.3 -   23.1]  1.8 dtk | langsung tayang tanpa download.
+[  23.5 -   23.9]  0.4 dtk | Kedua,
+[  24.4 -   32.1]  7.7 dtk | Gemini Live sekarang bisa lihat layar atau kameramu, lalu langsung kerja. Misalnya bandingin produk di layar,
+[  32.5 -   37.6]  5.1 dtk | hasilnya langsung disimpan ke Google Docs. Gratis di Android dan iPhone,
+[  38.0 -   46.0]  8.0 dtk | dan tetap jalan walau aplikasinya kamu tutup. Ketiga, Gemini di Windows sekarang bisa lihat jendela aplikasi
+[  46.0 -   47.3]  1.3 dtk | yang kamu bagikan.
+[  47.7 -   50.1]  2.4 dtk | Buka desainmu, share jendelanya,
+[  50.6 -   53.1]  2.5 dtk | lalu minta masukan langsung sambil kerja.
+[  53.8 -   56.3]  2.5 dtk | Save dulu, cobain 1 minggu ini.
