@@ -1,0 +1,193 @@
+{
+ "id": "BW-270102-02",
+ "mode": "talking_head",
+ "camera": "rekaman/BW-270102-02/kamera.mp4",
+ "sources": {
+  "rekaman/BW-270102-02/kamera.mp4": "1BJo0Vz-7icZOvSN59JpzVl_kf0QbpDW8"
+ },
+ "hook": "3 fitur AI Desember",
+ "highlight_words": [
+  "Canva",
+  "Gemini",
+  "gratis"
+ ],
+ "cut_silence": true,
+ "outro": "Follow @nopal.brainwork buat tips iklan & AI",
+ "vo_isi": {
+  "kalimat": [
+   "Pertama, Canva sekarang bisa publish langsung ke YouTube Shorts.",
+   {
+    "ucap": "Ada lebih dari dua puluh ribu template khusus Shorts.",
+    "teks": "Ada lebih dari 20.000 template khusus Shorts."
+   },
+   "Selesai edit, klik Share, pilih YouTube, langsung tayang tanpa download.",
+   "Kedua, Gemini Live sekarang bisa lihat layar atau kameramu, lalu langsung kerja.",
+   "Misalnya bandingin produk di layar, hasilnya langsung disimpan ke Google Docs.",
+   "Gratis di Android dan iPhone, dan tetap jalan walau aplikasinya kamu tutup.",
+   "Ketiga, Gemini di Windows sekarang bisa lihat jendela aplikasi yang kamu bagikan.",
+   "Buka desainmu, share jendelanya, lalu minta masukan langsung sambil kerja."
+  ]
+ },
+ "close_from_word": "sambil kerja",
+ "cover": [
+  {
+   "from_word": "bikin konten",
+   "scene": {
+    "type": "ed_judul",
+    "no": 1,
+    "total": 3,
+    "label": "Canva",
+    "kicker": "yang pertama",
+    "judul": "Publish **langsung ke Shorts**",
+    "aksen": "tanpa download dulu",
+    "foto": {
+     "url": "https://images.unsplash.com/photo-1679158321255-940da06b2b69?fm=jpg&q=80&w=2400",
+     "kredit": "Anastase Maragos / Unsplash",
+     "jenis": "stok"
+    },
+    "tag": "Foto ilustrasi"
+   }
+  },
+  {
+   "from_word": "YouTube Shorts",
+   "scene": {
+    "type": "ed_angka",
+    "no": 1,
+    "total": 3,
+    "label": "Template",
+    "kicker": "lebih dari",
+    "angka": "20.000",
+    "satuan": "template",
+    "judul": "Khusus **YouTube Shorts**",
+    "aksen": "template gratis, akun gratis bisa pakai"
+   }
+  },
+  {
+   "from_word": "khusus Shorts",
+   "scene": {
+    "type": "ed_situs",
+    "no": 1,
+    "total": 3,
+    "label": "Caranya",
+    "judul": "Share, pilih **YouTube**",
+    "aksen": "lalu Publish now",
+    "situs": "https://www.canva.com/help/edit-publish-youtube-shorts/",
+    "url_tampil": "canva.com/help",
+    "tag": "Canva Help Center"
+   }
+  },
+  {
+   "from_word": "tanpa download",
+   "scene": {
+    "type": "ed_judul",
+    "no": 2,
+    "total": 3,
+    "label": "Gemini Live",
+    "kicker": "kedua",
+    "judul": "Lihat **layarmu**",
+    "aksen": "lalu langsung kerja",
+    "foto": {
+     "url": "https://images.unsplash.com/photo-1744640326166-433469d102f2?fm=jpg&q=80&w=2400",
+     "kredit": "Immo Wegmann / Unsplash",
+     "jenis": "stok"
+    },
+    "tag": "Foto ilustrasi"
+   }
+  },
+  {
+   "from_word": "langsung kerja",
+   "scene": {
+    "type": "ed_banding",
+    "no": 2,
+    "total": 3,
+    "label": "Contohnya",
+    "judul": "Tunjukin, **beres**",
+    "kiri": {
+     "foto": null,
+     "ikon": "phone",
+     "tag": "Kamu",
+     "teks": "Share layar"
+    },
+    "kanan": {
+     "foto": null,
+     "ikon": "doc",
+     "tag": "Gemini",
+     "teks": "Simpan ke Docs"
+    }
+   }
+  },
+  {
+   "from_word": "Google Docs",
+   "scene": {
+    "type": "ed_judul",
+    "no": 2,
+    "total": 3,
+    "label": "Gratis",
+    "kicker": "bonusnya",
+    "judul": "Android **& iPhone**",
+    "aksen": "tetap jalan walau ditutup"
+   }
+  },
+  {
+   "from_word": "kamu tutup",
+   "scene": {
+    "type": "ed_judul",
+    "no": 3,
+    "total": 3,
+    "label": "Gemini Windows",
+    "kicker": "ketiga",
+    "judul": "Share **jendela aplikasi**",
+    "aksen": "minta masukan sambil kerja",
+    "foto": {
+     "url": "https://images.unsplash.com/photo-1683836809851-9e3aad661ffd?fm=jpg&q=80&w=2400",
+     "kredit": "EFFYDESK / Unsplash",
+     "jenis": "stok"
+    },
+    "tag": "Foto ilustrasi"
+   }
+  },
+  {
+   "from_word": "kamu bagikan",
+   "scene": {
+    "type": "ed_daftar",
+    "no": 3,
+    "total": 3,
+    "label": "Caranya",
+    "judul": "Minta **feedback**",
+    "items": [
+     "Buka desainmu",
+     "Share jendelanya",
+     "Minta masukan"
+    ]
+   }
+  }
+ ],
+ "pil": [
+  {
+   "from_word": "gila-gilaan",
+   "teks": "gila-gilaan",
+   "sisi": "kanan"
+  },
+  {
+   "from_word": "Save",
+   "teks": "save dulu",
+   "sisi": "kiri"
+  }
+ ],
+ "efek_wajah": {
+  "zoom": true,
+  "snap": [
+   "gila-gilaan",
+   "Save"
+  ],
+  "chat": [
+   {
+    "from_word": "fitur",
+    "teks": "apa aja tuh?",
+    "dari": "kamu",
+    "dur": 2.4
+   }
+  ]
+ },
+ "_catatan": "Produser 31 Des 2026. Sumber: canva.com/help/edit-publish-youtube-shorts + Manila Bulletin 17 Des 2026 (Canva x YouTube Shorts); blog.google new-gemini-agent 14 Des 2026 + gemini.google/release-notes 2026.12.14 (Gemini Live, gratis Android/iOS, kecuali EEA/UK/Swiss/Nigeria) dan 2026.12.15 (Gemini Windows: window sharing rolling out globally to all users)."
+}
