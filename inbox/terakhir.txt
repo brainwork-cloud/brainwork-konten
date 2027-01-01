@@ -1,3 +1,2 @@
 3 file di inbox
-masuk: queue__BW-261231-02__youtube__202701011057.json -> queue/BW-261231-02__youtube.json
-selesai: 1 file diimpor, 0 gagal
+selesai: 0 file diimpor, 0 gagal
