@@ -20,7 +20,7 @@
     "ucap": "Ada lebih dari dua puluh ribu template khusus Shorts.",
     "teks": "Ada lebih dari 20.000 template khusus Shorts."
    },
-   "Selesai edit, klik Share, pilih YouTube, langsung tayang tanpa download.",
+   "Kalau sudah selesai, klik Share, pilih YouTube, langsung tayang tanpa download.",
    "Kedua, Gemini Live sekarang bisa lihat layar atau kameramu, lalu langsung kerja.",
    "Misalnya bandingin produk di layar, hasilnya langsung disimpan ke Google Docs.",
    "Gratis di Android dan iPhone, dan tetap jalan walau aplikasinya kamu tutup.",
@@ -189,5 +189,9 @@
    }
   ]
  },
- "_catatan": "Produser 31 Des 2026. Sumber: canva.com/help/edit-publish-youtube-shorts + Manila Bulletin 17 Des 2026 (Canva x YouTube Shorts); blog.google new-gemini-agent 14 Des 2026 + gemini.google/release-notes 2026.12.14 (Gemini Live, gratis Android/iOS, kecuali EEA/UK/Swiss/Nigeria) dan 2026.12.15 (Gemini Windows: window sharing rolling out globally to all users)."
+ "_catatan": "Produser 31 Des 2026. Sumber: canva.com/help/edit-publish-youtube-shorts + Manila Bulletin 17 Des 2026 (Canva x YouTube Shorts); blog.google new-gemini-agent 14 Des 2026 + gemini.google/release-notes 2026.12.14 (Gemini Live, gratis Android/iOS, kecuali EEA/UK/Swiss/Nigeria) dan 2026.12.15 (Gemini Windows: window sharing rolling out globally to all users). | Putaran perbaikan 1 (1 Jan 2027): fix subtitle pembuka 'tools .ai'->'tools AI', 'gila -gilaan'->'gila-gilaan'; kalimat mesin 3 diganti karena clone mengucap 'Setelah saya edit'.",
+ "fix": {
+  "tools ai": "tools AI",
+  "gila gilaan": "gila-gilaan"
+ }
 }

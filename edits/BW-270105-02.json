@@ -1,0 +1,214 @@
+{
+ "id": "BW-270105-02",
+ "mode": "talking_head",
+ "camera": "rekaman/BW-270105-02/kamera.mp4",
+ "sources": {
+  "rekaman/BW-270105-02/kamera.mp4": "1B5evacel5CiIXcgILUZbLs5SK8Oz0JaN"
+ },
+ "hook": "3 fitur baru Edits",
+ "highlight_words": [
+  "Edits",
+  "gratis",
+  "Mac"
+ ],
+ "cut_silence": true,
+ "outro": "Follow @nopal.brainwork buat tips iklan & AI",
+ "vo_isi": {
+  "kalimat": [
+   {
+    "ucap": "Pertama, ada Edits Cloud, penyimpanan online sepuluh giga tanpa bayar.",
+    "teks": "Pertama, ada Edits Cloud, penyimpanan online 10 GB tanpa bayar."
+   },
+   {
+    "ucap": "Proyek videomu bisa dibuka lagi di hape lain, asal sama-sama iPhone atau Android.",
+    "teks": "Proyek videomu bisa dibuka lagi di HP lain, asal sama-sama iPhone atau Android."
+   },
+   {
+    "ucap": "Fiturnya dirilis bertahap, jadi cek ikon awan di tab projek.",
+    "teks": "Fiturnya dirilis bertahap, jadi cek ikon awan di tab Projects."
+   },
+   {
+    "ucap": "Kedua, update dua puluh satu Desember di iPhone bawa ukuran layar baru.",
+    "teks": "Kedua, update 21 Desember di iPhone bawa ukuran layar baru."
+   },
+   {
+    "ucap": "Sekarang bisa langsung edit di tiga banding empat, satu banding satu, atau enam belas banding sembilan.",
+    "teks": "Sekarang bisa langsung edit di 3:4, 1:1, atau 16:9."
+   },
+   {
+    "ucap": "Ditambah Doodles, coret-coret di video pakai dua puluh empat kuas.",
+    "teks": "Ditambah Doodles, coret-coret di video pakai 24 kuas."
+   },
+   {
+    "ucap": "Ketiga, Edits sekarang ada versi Mac, gratis, untuk Mac chip em satu ke atas.",
+    "teks": "Ketiga, Edits sekarang ada versi Mac, gratis, untuk Mac chip M1 ke atas."
+   },
+   {
+    "ucap": "Ekspor sampai empat K tanpa watermark, lalu publish langsung ke Instagram.",
+    "teks": "Ekspor sampai 4K tanpa watermark, lalu publish langsung ke Instagram."
+   }
+  ]
+ },
+ "close_from_word": "ke Instagram",
+ "cover": [
+  {
+   "from_word": "Pertama",
+   "scene": {
+    "type": "ed_judul",
+    "no": 1,
+    "total": 3,
+    "label": "Edits Cloud",
+    "kicker": "yang pertama",
+    "judul": "Gratis **10 GB**",
+    "aksen": "buat simpan proyek",
+    "foto": {
+     "url": "https://images.unsplash.com/photo-1679158321255-940da06b2b69?fm=jpg&q=80&w=2400",
+     "kredit": "Anastase Maragos / Unsplash",
+     "jenis": "stok"
+    },
+    "tag": "Foto ilustrasi"
+   }
+  },
+  {
+   "from_word": "tanpa bayar",
+   "scene": {
+    "type": "ed_banding",
+    "no": 1,
+    "total": 3,
+    "label": "Pindah HP",
+    "judul": "Sama **platform**",
+    "kiri": {
+     "foto": null,
+     "ikon": "check",
+     "tag": "Bisa",
+     "teks": "iPhone ke iPhone"
+    },
+    "kanan": {
+     "foto": null,
+     "ikon": "cross",
+     "tag": "Belum bisa",
+     "teks": "iPhone ke Android"
+    }
+   }
+  },
+  {
+   "from_word": "atau Android",
+   "scene": {
+    "type": "ed_situs",
+    "no": 1,
+    "total": 3,
+    "label": "Cek",
+    "judul": "Cari **ikon awan**",
+    "aksen": "di tab Projects",
+    "situs": "https://edits.instagram.com/blog/edits-cloud-edits-plus/",
+    "url_tampil": "edits.instagram.com/blog",
+    "tag": "Blog resmi Edits"
+   }
+  },
+  {
+   "from_word": "Kedua",
+   "scene": {
+    "type": "ed_judul",
+    "no": 2,
+    "total": 3,
+    "label": "Update iPhone",
+    "kicker": "kedua",
+    "judul": "Ukuran **layar baru**",
+    "aksen": "update 21 Desember",
+    "foto": {
+     "url": "https://images.unsplash.com/photo-1759215524547-6aa9692ceea2?fm=jpg&q=80&w=2400",
+     "kredit": "Swello / Unsplash",
+     "jenis": "stok"
+    },
+    "tag": "Foto ilustrasi"
+   }
+  },
+  {
+   "from_word": "layar baru",
+   "scene": {
+    "type": "ed_daftar",
+    "no": 2,
+    "total": 3,
+    "label": "Rasio",
+    "judul": "Pilih **ukuran**",
+    "items": [
+     "3:4 untuk feed",
+     "1:1 kotak",
+     "16:9 landscape"
+    ]
+   }
+  },
+  {
+   "from_word": "Ditambah",
+   "scene": {
+    "type": "ed_judul",
+    "no": 2,
+    "total": 3,
+    "label": "Doodles",
+    "kicker": "bonusnya",
+    "judul": "Coret di **video**",
+    "aksen": "24 kuas, bisa dianimasikan"
+   }
+  },
+  {
+   "from_word": "Ketiga",
+   "scene": {
+    "type": "ed_judul",
+    "no": 3,
+    "total": 3,
+    "label": "Edits Mac",
+    "kicker": "ketiga",
+    "judul": "Gratis **di Mac**",
+    "aksen": "chip M1 ke atas",
+    "foto": {
+     "url": "https://images.unsplash.com/photo-1683836809851-9e3aad661ffd?fm=jpg&q=80&w=2400",
+     "kredit": "EFFYDESK / Unsplash",
+     "jenis": "stok"
+    },
+    "tag": "Foto ilustrasi"
+   }
+  },
+  {
+   "from_word": "ke atas",
+   "scene": {
+    "type": "ed_situs",
+    "no": 3,
+    "total": 3,
+    "label": "Desktop",
+    "judul": "**4K** tanpa watermark",
+    "aksen": "publish langsung ke IG",
+    "situs": "https://edits.instagram.com/desktop/",
+    "url_tampil": "edits.instagram.com/desktop",
+    "tag": "Situs resmi Edits"
+   }
+  }
+ ],
+ "pil": [
+  {
+   "from_word": "gratis",
+   "teks": "gratis",
+   "sisi": "kanan"
+  },
+  {
+   "from_word": "komentar",
+   "teks": "tulis di komentar",
+   "sisi": "kiri"
+  }
+ ],
+ "efek_wajah": {
+  "zoom": true,
+  "snap": [
+   "gratis",
+   "komentar"
+  ],
+  "chat": [
+   {
+    "from_word": "fitur",
+    "teks": "fitur apa aja?",
+    "dari": "kamu",
+    "dur": 2.4
+   }
+  ]
+ },
+ "_catatan": "Produser 1 Jan 2027. Sumber resmi: edits.instagram.com/blog/edits-cloud-edits-plus (10 Des 2026: Edits Cloud 10GB gratis, bertahap, iOS/Android platform sama, ikon awan di tab Projects); App Store Edits v460.0 21 Des 2026 (Doodles 24 kuas, rasio 9:16/3:4/1:1/16:9); edits.instagram.com/desktop (Mac Apple silicon M1+, gratis, ekspor 4K tanpa watermark, publish ke Instagram)."
+}
