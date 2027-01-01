@@ -1,4 +1,5 @@
-zoom pelan: 0.0-7.9 dtk, 53.0-56.0 dtk
-snap zoom 'Save' 53.3 dtk
+zoom pelan: 0.0-7.9 dtk, 52.6-55.6 dtk
+snap zoom 'gila-gilaan' 2.9 dtk
+snap zoom 'Save' 52.9 dtk
 chat 5.7-7.9 dtk dari kamu: apa aja tuh?
-332 dari 1680 frame diubah
+332 dari 1668 frame diubah

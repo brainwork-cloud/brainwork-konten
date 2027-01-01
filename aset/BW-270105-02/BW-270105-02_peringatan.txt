@@ -1,0 +1,3 @@
+vo_isi kalimat 5: ucapan clone mungkin kurang jelas (mirip 0.77). Naskah: 'Sekarang bisa langsung edit di 3:4, 1:1, atau 16:9.' | terdengar: 'Sekarang bisa langsung edit di 3 banding 4, 1 banding 1, atau 16 banding 9.'. Ubah ejaan di 'ucap' (eja singkatan, ganti kata) lalu render ulang
+cover pada 31.6 dtk berdurasi 9.7 dtk (> 8,5): tambah item cover supaya layar tidak diam lama
+DURASI 62.6 dtk melebihi batas 60 dtk: potong minimal 3.1 dtk lagi lewat 'cut_ranges' (detik rekaman asli; daftar kalimat berwaktu ada di BW-270105-02_kalimat.txt). Buang dulu rekaman ulang atau kalimat berulang, basa-basi, penjelasan kedua untuk poin yang sama, lalu poin paling tidak berdampak. Jangan buang kalimat pembuka dan penutup.

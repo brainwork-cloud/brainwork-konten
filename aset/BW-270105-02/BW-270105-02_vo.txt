@@ -1,0 +1,28 @@
+VO isi suara clone (OmniVoice). Pembuka asli 0-9.3 dtk, VO clone 9.3-62.1 dtk, penutup asli sampai 66.0 dtk.
+Pembuka terdengar: Aplikasi edit gratis dari Instagram baru dapet fitur baru, dan banyak yang masih belum tahu.
+Penutup terdengar: Udah ada yang pernah coba edit? Tulis di komentar.
+1. 6.0 dtk | mirip 0.97
+   naskah   : Pertama, ada Edits Cloud, penyimpanan online 10 GB tanpa bayar.
+   terdengar: Pertama, ada Edits Cloud, penyimpanan online 10 giga tanpa bayar.
+2. 6.7 dtk | mirip 0.99
+   naskah   : Proyek videomu bisa dibuka lagi di HP lain, asal sama-sama iPhone atau Android.
+   terdengar: Proyek videomu bisa dibuka lagi di HP lain, asal sama -sama iPhone atau Android.
+3. 5.0 dtk | mirip 0.96
+   naskah   : Fiturnya dirilis bertahap, jadi cek ikon awan di tab Projects.
+   terdengar: Fiturnya dirilis bertahap jadi cek ikon awan di top project.
+4. 6.0 dtk | mirip 1.00
+   naskah   : Kedua, update 21 Desember di iPhone bawa ukuran layar baru.
+   terdengar: Kedua, Update 21 Desember di iPhone, bawa ukuran layar baru.
+5. 8.9 dtk | mirip 0.77
+   naskah   : Sekarang bisa langsung edit di 3:4, 1:1, atau 16:9.
+   terdengar: Sekarang bisa langsung edit di 3 banding 4, 1 banding 1, atau 16 banding 9.
+6. 5.5 dtk | mirip 0.99
+   naskah   : Ditambah Doodles, coret-coret di video pakai 24 kuas.
+   terdengar: Ditambah doodles, coret -coret di video pakai 24 kuas.
+7. 6.5 dtk | mirip 0.99
+   naskah   : Ketiga, Edits sekarang ada versi Mac, gratis, untuk Mac chip M1 ke atas.
+   terdengar: Ketiga, edit sekarang ada versi Mac gratis untuk Mac chip M1 ke atas.
+8. 6.4 dtk | mirip 0.97
+   naskah   : Ekspor sampai 4K tanpa watermark, lalu publish langsung ke Instagram.
+   terdengar: Export sampai 4K tanpa watermark, lalu publish langsung ke Instagram.
+LABEL AI: wajib dinyalakan saat terbit.

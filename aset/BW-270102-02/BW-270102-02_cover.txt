@@ -1,9 +1,9 @@
-wajah tampil: 0-7.9 dtk dan 53.0-56.0 dtk
-   7.9 dtk |  5.3 dtk | ed_judul | 
-  13.2 dtk |  4.0 dtk | ed_angka | 
-  17.2 dtk |  5.8 dtk | ed_situs | 
-  23.0 dtk |  6.2 dtk | ed_judul | 
-  29.2 dtk |  6.3 dtk | ed_banding | 
-  35.4 dtk |  5.8 dtk | ed_judul | 
-  41.2 dtk |  6.0 dtk | ed_judul | 
-  47.2 dtk |  5.8 dtk | ed_daftar | 
+wajah tampil: 0-7.9 dtk dan 52.6-55.6 dtk
+   7.9 dtk |  5.0 dtk | ed_judul | 
+  12.9 dtk |  3.9 dtk | ed_angka | 
+  16.8 dtk |  6.2 dtk | ed_situs | 
+  23.0 dtk |  6.5 dtk | ed_judul | 
+  29.5 dtk |  6.0 dtk | ed_banding | 
+  35.6 dtk |  5.7 dtk | ed_judul | 
+  41.3 dtk |  5.6 dtk | ed_judul | 
+  46.9 dtk |  5.7 dtk | ed_daftar | 
